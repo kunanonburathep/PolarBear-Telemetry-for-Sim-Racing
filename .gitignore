@@ -1,0 +1,30 @@
+# Device-specific connection settings and private lap recordings
+settings.local.json
+settings.local.json.*
+sessions/
+.apex-backups/
+web-backup-*/
+# Python / OS / editor
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Local telemetry exports, packet captures, credentials and backups
+*.csv
+*.pcap
+*.pcapng
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.p12
+*.pfx
+*.bak
+credentials.json
+secrets.json

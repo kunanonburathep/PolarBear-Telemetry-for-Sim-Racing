@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PolarBear Telemetry · Installation Guide</title>
+<style>
+:root{color-scheme:dark;--bg:#081323;--panel:#101f35;--fg:#eef4fd;--muted:#9aafc9;--line:#2a405c;--accent:#ff9d55;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);margin:0;line-height:1.65}main{max-width:830px;margin:auto;padding:28px 20px 55px}header{border-bottom:2px solid var(--accent);padding-bottom:22px;margin-bottom:24px}h1{font-size:clamp(26px,5vw,38px);line-height:1.2;margin:9px 0}h2{font-size:22px;margin:28px 0 10px;line-height:1.4;color:var(--accent)}p,li{font-size:15px}li{margin:7px 0}.eyebrow{font-size:11px;letter-spacing:1.6px;color:var(--accent);font-weight:800}.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.nav a{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px;text-decoration:none}a{color:#8fc2ff}code{background:var(--panel);padding:2px 5px;border-radius:4px;word-break:break-word}pre{overflow:auto;background:var(--panel);padding:14px;border:1px solid var(--line);border-radius:8px}pre code{padding:0}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:10px;vertical-align:top}th{color:var(--accent)}.tablewrap{border:1px solid var(--line);border-radius:10px;overflow:auto;background:var(--panel)}section+section{border-top:2px solid var(--line);margin-top:40px;padding-top:24px}footer{border-top:1px solid var(--line);margin-top:28px;padding-top:15px;color:var(--muted);font-size:12px}strong{color:#fff}section{scroll-margin-top:12px}
+</style></head><body><main>
+<header><div class="eyebrow">POLARBEAR TELEMETRY · MAX EDITION · v0.6</div><h1>Installation guide / คู่มือติดตั้ง</h1><div class="nav"><a href="#en">English</a><a href="#th" lang="th">ภาษาไทย</a><a href="/">Dashboard</a></div></header>
+<section id="en" lang="en"><h1>Quick installation guide</h1><p>PolarBear Telemetry runs on your Mac and receives live telemetry from your PS5. You can view it on your Mac or iPad. No paid API, subscription or additional Python packages are required.</p>
+<h2>1. What you need</h2>
+<ul>
+<li>Mac with Python 3.9 or newer (<a href="https://www.python.org/downloads/macos/">download Python</a>).</li>
+<li>PS5 with F1 25 (including the 2026 Season Pack) or Gran Turismo 7.</li>
+<li>Mac, PS5 and optional iPad on the <strong>same home network</strong>. A wired PS5 is fine.</li>
+</ul>
+<h2>2. Start the app on your Mac</h2>
+<ol>
+<li>On GitHub, select <strong>Code → Download ZIP</strong>, then extract it.</li>
+<li>Open the extracted folder and double-click <strong>Start.command</strong>.</li>
+<li>Keep the Terminal window open. The dashboard opens in Safari.</li>
+</ol>
+<p>If the downloaded launcher cannot open, open Terminal, type <code>cd </code> followed by a space, drag the extracted folder into Terminal, press Return, then run:</p>
+<pre><code>python3 server.py</code></pre>
+<p>Open <a href="http://127.0.0.1:8765">http://127.0.0.1:8765</a> on your Mac. Choose <strong>Connect</strong> to see the Mac&#x27;s current IP address. The first launch is in Demo mode; the app remembers the last selected source after you apply a connection.</p>
+<h2>3. Connect F1 25 / 2026 Season Pack</h2>
+<p>In PolarBear Telemetry, open <strong>Connect → F1 25 / 26 → Apply connection</strong>.</p>
+<p>On PS5, open <strong>Game Options → Settings → Telemetry Settings</strong>:</p>
+<div class="tablewrap"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody>
+<tr><td>UDP Telemetry</td><td>On</td></tr>
+<tr><td>UDP Broadcast Mode</td><td>Off</td></tr>
+<tr><td>UDP IP Address</td><td>Your <strong>Mac&#x27;s IP</strong> shown on Connect</td></tr>
+<tr><td>UDP Port</td><td>20777</td></tr>
+<tr><td>UDP Send Rate</td><td>20 Hz</td></tr>
+<tr><td>UDP Format</td><td>2025 for the standard format; 2026 for the Season Pack data</td></tr>
+</tbody></table></div>
+<p>Start Time Trial or Practice and start driving.</p>
+<h2>4. Connect Gran Turismo 7</h2>
+<ol>
+<li>On PS5 open <strong>Settings → Network → Connection Status → View Connection Status</strong>.</li>
+<li>Note the console&#x27;s IPv4 address.</li>
+<li>In the dashboard open <strong>Connect → Gran Turismo 7</strong>.</li>
+<li>Enter the <strong>PS5&#x27;s IP</strong>, not your Mac&#x27;s IP, and select <strong>Apply connection</strong>.</li>
+<li>Start GT7 Time Trial and begin driving.</li>
+</ol>
+<p>No in-game UDP settings are required for GT7. The app sends its heartbeat to UDP 33739 and receives telemetry on UDP 33740 automatically.</p>
+<h2>5. View on iPad</h2>
+<p>Open Safari on the iPad. Enter the Mac URL shown in Terminal or Connect (for example, <code>http://192.168.1.10:8765</code>). Use your actual Mac address, not the example.</p>
+<p>Optional: <strong>Share → Add to Home Screen</strong>. Keep the Mac server running and the iPad on the same network.</p>
+<h2>6. Check the connection and record laps</h2>
+<div class="tablewrap"><table><thead><tr><th>Dashboard status</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Demo mode</td><td>Simulated data only</td></tr>
+<tr><td>Waiting for game</td><td>No fresh game telemetry</td></tr>
+<tr><td>Live connected</td><td>Live data is arriving</td></tr>
+<tr><td>● REC</td><td>Current lap samples are being collected</td></tr>
+</tbody></table></div>
+<p>Drive three complete laps first. Then open <strong>Analysis</strong> to compare the selected lap against the fastest eligible other lap from the same session. For F1, open <strong>Energy &amp; Aero</strong> to inspect ERS and Active Aero where available; GT7 does not show F1-only features.</p>
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong>Waiting for game:</strong> start an actual timed lap; check the selected source and the game&#x27;s IP settings.</li>
+<li><strong>F1 not connected:</strong> use the Mac&#x27;s IP, UDP 20777 and a supported format (2025 or 2026).</li>
+<li><strong>GT7 not connected:</strong> use the PS5&#x27;s IPv4 address. Check that GT7 is running and that another telemetry app is not occupying the same UDP port on the Mac.</li>
+<li><strong>iPad cannot open the page:</strong> check that the Mac opens the dashboard, then check its current LAN address and that the devices are not on an isolated guest network. Allow Python local-network access if macOS requests it; do not disable security protections.</li>
+<li><strong>GT7 says Unknown track:</strong> expected; track identity is not reliably included in the supported GT7 packet.</li>
+<li><strong>No recorded laps:</strong> finish full laps. An incomplete first lap might be excluded.</li>
+</ul>
+<h2>Updating or moving the app</h2>
+<p>Stop the running server before updating. Back up <code>sessions/</code> (lap recordings) and <code>settings.local.json</code> (private connection settings), then preserve these files in the new installation. Run Start.command again. These files are ignored by Git.</p>
+<p>Use only your trusted local network. The dashboard has no authentication; do not expose or port-forward it to the Internet. This is experimental simulator telemetry software, not a guaranteed optimal race engineer.</p><p><a href="#th">ภาษาไทย ↓</a></p></section>
+<section id="th" lang="th"><h1>คู่มือติดตั้งแบบง่าย</h1><p>PolarBear Telemetry เป็น Dashboard ที่รันบน Mac รับข้อมูลจากเกมบน PS5 แล้วแสดงผลผ่าน Safari บน Mac หรือ iPad โดยไม่ต้องจ่ายค่าสมาชิกหรือใช้ API เพิ่มเติม</p>
+<h2>1. สิ่งที่ต้องมี</h2>
+<ul>
+<li>Mac ที่ติดตั้ง Python 3.9 ขึ้นไป (<a href="https://www.python.org/downloads/macos/">ดาวน์โหลด Python</a>)</li>
+<li>PS5 ที่มีเกม F1 25 / 2026 Season Pack หรือ Gran Turismo 7</li>
+<li>Mac, PS5 และ iPad (ถ้ามี) เชื่อมต่อ <strong>เครือข่ายบ้านเดียวกัน</strong> โดย PS5 ใช้สาย LAN ได้</li>
+</ul>
+<h2>2. เปิดโปรแกรมบน Mac</h2>
+<ol>
+<li>ใน GitHub กด <strong>Code → Download ZIP</strong> แล้วแตกไฟล์</li>
+<li>เปิดโฟลเดอร์ที่แตกไฟล์แล้ว ดับเบิลคลิก <strong>Start.command</strong></li>
+<li>อย่าปิดหน้าต่าง Terminal โปรแกรมจะเปิด Dashboard ให้อัตโนมัติ</li>
+</ol>
+<p>ถ้าเปิด Start.command ไม่ได้ ให้เปิด Terminal พิมพ์ <code>cd </code> (มีช่องว่างต่อท้าย) ลากโฟลเดอร์โปรแกรมลงใน Terminal แล้วกด Return จากนั้นพิมพ์:</p>
+<pre><code>python3 server.py</code></pre>
+<p>เปิด <a href="http://127.0.0.1:8765">http://127.0.0.1:8765</a> บน Mac แล้วเข้า <strong>Connect</strong> เพื่อดู IP ปัจจุบันของ Mac ครั้งแรกโปรแกรมอยู่ใน Demo Mode และจะจำเกมที่เลือกล่าสุดหลังจากกด Apply connection</p>
+<h2>3. ตั้งค่า F1 25 / 2026 Season Pack</h2>
+<p>บน Dashboard กด <strong>Connect → F1 25 / 26 → Apply connection</strong></p>
+<p>บน PS5 เข้าเกมแล้วไปที่ <strong>Game Options → Settings → Telemetry Settings</strong> จากนั้นตั้งค่าดังนี้</p>
+<div class="tablewrap"><table><thead><tr><th>Setting</th><th>ค่าที่ต้องใส่</th></tr></thead><tbody>
+<tr><td>UDP Telemetry</td><td>On</td></tr>
+<tr><td>UDP Broadcast Mode</td><td>Off</td></tr>
+<tr><td>UDP IP Address</td><td><strong>IP ของ Mac</strong> ที่แสดงในหน้า Connect</td></tr>
+<tr><td>UDP Port</td><td>20777</td></tr>
+<tr><td>UDP Send Rate</td><td>20 Hz</td></tr>
+<tr><td>UDP Format</td><td>2025 สำหรับรูปแบบปกติ หรือ 2026 สำหรับข้อมูล Season Pack</td></tr>
+</tbody></table></div>
+<p>เข้า Time Trial หรือ Practice แล้วเริ่มขับรถ</p>
+<h2>4. ตั้งค่า Gran Turismo 7</h2>
+<ol>
+<li>บน PS5 ไปที่ <strong>Settings → Network → Connection Status → View Connection Status</strong></li>
+<li>ดู IPv4 Address ของ PS5</li>
+<li>บน Dashboard กด <strong>Connect → Gran Turismo 7</strong></li>
+<li>ใส่ <strong>IP ของ PS5 ไม่ใช่ IP ของ Mac</strong> แล้วกด <strong>Apply connection</strong></li>
+<li>เข้า GT7 Time Trial แล้วเริ่มขับรถ</li>
+</ol>
+<p>GT7 ไม่ต้องตั้งค่า UDP ในเกม โปรแกรมส่ง Heartbeat ไปที่พอร์ต 33739 และรับข้อมูลที่พอร์ต 33740 ให้อัตโนมัติ</p>
+<h2>5. เปิดบน iPad</h2>
+<p>เปิด Safari บน iPad แล้วพิมพ์ URL ของ Mac ตามที่แสดงใน Terminal หรือหน้า Connect เช่น <code>http://192.168.1.10:8765</code> (เปลี่ยน IP ตัวอย่างเป็น IP จริงของ Mac)</p>
+<p>ถ้าอยากเปิดเหมือนแอป ให้กด <strong>Share → Add to Home Screen</strong> อย่าปิด Server บน Mac และให้ iPad อยู่เครือข่ายเดียวกัน</p>
+<h2>6. จะรู้ได้อย่างไรว่าเชื่อมต่อสำเร็จ</h2>
+<div class="tablewrap"><table><thead><tr><th>สถานะ</th><th>ความหมาย</th></tr></thead><tbody>
+<tr><td>Demo mode</td><td>ข้อมูลจำลอง</td></tr>
+<tr><td>Waiting for game</td><td>ยังไม่ได้รับข้อมูลล่าสุดจากเกม</td></tr>
+<tr><td>Live connected</td><td>ได้รับข้อมูลจากเกมแล้ว</td></tr>
+<tr><td>● REC</td><td>กำลังเก็บข้อมูลของรอบปัจจุบัน</td></tr>
+</tbody></table></div>
+<p>ลองขับให้ครบ 3 รอบก่อน จากนั้นเปิด <strong>Analysis</strong> เพื่อเปรียบเทียบกับรอบอื่นที่เร็วที่สุดและเข้าเกณฑ์ใน Session เดียวกัน ถ้าเล่น F1 สามารถเปิด <strong>Energy &amp; Aero</strong> เพื่อดู ERS และ Active Aero ตามข้อมูลที่เกมรองรับได้ ซึ่งเมนูนี้จะไม่แสดงใน GT7</p>
+<h2>7. การแก้ปัญหาเบื้องต้น</h2>
+<ul>
+<li><strong>Waiting for game:</strong> ลองเข้า Timed Lap แล้วเริ่มขับ ตรวจว่าเลือกเกมถูกต้อง</li>
+<li><strong>F1 ไม่เชื่อมต่อ:</strong> ตรวจ IP ของ Mac, UDP Port 20777 และ Format 2025/2026</li>
+<li><strong>GT7 ไม่เชื่อมต่อ:</strong> ตรวจ IPv4 Address ของ PS5 และตรวจว่าไม่มีแอปรับ Telemetry อื่นบน Mac จับพอร์ตเดียวกัน</li>
+<li><strong>iPad เปิดไม่ได้:</strong> ทดสอบหน้า Dashboard บน Mac ก่อน เช็ก IP ของ Mac และเครือข่าย Wi-Fi ไม่ควรเป็น Guest Network ที่แยกอุปกรณ์ออกจากกัน หาก macOS ขอสิทธิ์ Local Network ให้พิจารณาอนุญาต Python โดยไม่ต้องปิดระบบรักษาความปลอดภัย</li>
+<li><strong>GT7 ขึ้น Unknown track:</strong> เป็นข้อจำกัดของข้อมูลจากเกม ไม่ใช่ความผิดพลาดในการเชื่อมต่อ</li>
+<li><strong>ไม่มีข้อมูลรอบ:</strong> ขับให้จบรอบเต็ม ๆ รอบแรกที่เริ่มบันทึกกลางสนามอาจไม่ถูกบันทึก</li>
+</ul>
+<h2>8. วิธีอัปเดตโดยไม่เสียข้อมูล</h2>
+<p>หยุด Server ก่อนอัปเดต สำรองโฟลเดอร์ <code>sessions/</code> (บันทึกรอบ) และไฟล์ <code>settings.local.json</code> (การเชื่อมต่อเฉพาะเครื่อง) ไว้ แล้วเก็บสองรายการนี้ไว้ในโฟลเดอร์ใหม่ จากนั้นเปิด Start.command อีกครั้ง ข้อมูลเหล่านี้ถูกตั้งค่าไม่ให้ Git ติดตาม</p>
+<p>โปรแกรมนี้ออกแบบสำหรับเครือข่ายบ้านที่ไว้ใจได้เท่านั้น Dashboard ไม่มีระบบยืนยันตัวตน อย่าเปิด Port Forwarding หรือเผยแพร่ Server สู่ Internet และโปรแกรมนี้ยังเป็นซอฟต์แวร์ทดลอง</p><p><a href="#en">English ↑</a></p></section><footer>PolarBear Telemetry for Sim Racing · Local network only</footer></main></body></html>

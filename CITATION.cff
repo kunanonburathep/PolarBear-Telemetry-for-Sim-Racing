@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use PolarBear Telemetry in research, a publication, or a public project, please cite this repository. Retain the required notices when redistributing the software."
+type: software
+title: "PolarBear Telemetry for Sim Racing"
+authors:
+  - family-names: Burathep
+    given-names: Kunanon
+    alias: "kunanonburathep"
+repository-code: "https://github.com/kunanonburathep/PolarBear-Telemetry-for-Sim-Racing"
+version: "0.6"
+date-released: 2026-12-31
+license: PolyForm-Noncommercial-1.0.0
