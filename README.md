@@ -57,24 +57,23 @@ This is a working initial build tested on generated UDP packets, HTTP endpoints 
 - Source and last valid PS5 IPv4 address are stored locally in `settings.local.json` after applying a connection. F1 mode, UDP ports 20777/33739/33740 and web port 8765 are unchanged. The Mac's IP is discovered each run. The settings file is ignored by Git and is not included in a fresh clone. Copy `settings.example.json` if you prefer manual configuration.
 - Run the test suite with `python3 -m unittest -v test_server`. HTTP/UDP integration tests use temporary ports/settings and should be run in an environment permitting local sockets.
 
-### Repository privacy
-The local settings file, recordings, backups, Python cache and environment files are excluded from Git. Do not add private recordings, console IPs, or credentials to commits. The app is local-network-only; do not expose its unauthenticated server to the Internet.
+## License & Credits
 
-## License and attribution
+PolarBear Telemetry is a personal side project built for fun and a love of sim racing.
 
-PolarBear Telemetry is **source-available for noncommercial use** under the [PolyForm Noncommercial License 1.0.0](LICENSE). You may use, study, modify, and redistribute it within the permitted purposes. It is not licensed for resale or other commercial use outside the license's permitted purposes. Keep the [required credit and license notices](NOTICE) with any redistributed copy, including modifications. Commercial use outside the license requires separate permission from the rights holder.
+Feel free to use, modify, and share it for non-commercial purposes under the [PolyForm Noncommercial License 1.0.0](LICENSE).
 
-This is a noncommercial source-available license, not an OSI-approved open-source license. The full license text controls if this summary differs.
+Just a few things to keep in mind:
 
-**Credit:** Kunanon Burathep, project creator and maintainer. Code generated with the assistance of ChatGPT.
+- Don't sell it or use it commercially without permission.
+- Keep the original [license and credits](NOTICE) when sharing or modifying it.
+- If you build something based on this project, a credit and a link back to this repository would be appreciated.
 
-If you use or build on this project in research, an article, or a public project, please cite:
+**Created by:** Kunanon Burathep  
+**Built with:** ChatGPT 6.3 Astra
 
-> Burathep, K. (2026). *PolarBear Telemetry for Sim Racing* (Version 0.6) [Computer software]. https://github.com/kunanonburathep/PolarBear-Telemetry-for-Sim-Racing
+**ภาษาไทย:** โปรเจกต์นี้ทำขึ้นเป็นงานอดิเรกสำหรับคนชอบ Sim Racing สามารถนำไปใช้ แก้ไข และแชร์ต่อได้ฟรี ขอแค่อย่านำไปขายหรือใช้เชิงพาณิชย์โดยไม่ได้รับอนุญาต และอย่าลืมให้เครดิตกันด้วยครับ
 
-A machine-readable citation is available in [CITATION.cff](CITATION.cff).
+For privacy and security information, see [SECURITY.md](SECURITY.md).
 
-**ภาษาไทย:** อนุญาตให้ใช้งาน ศึกษา แก้ไข และเผยแพร่ต่อเพื่อวัตถุประสงค์ที่ได้รับอนุญาตตาม License แต่ไม่อนุญาตให้นำไปขายหรือใช้งานเชิงพาณิชย์นอกเหนือจากที่ License อนุญาต ต้องคงข้อความให้เครดิตและ License เมื่อเผยแพร่ต่อ และขอให้ Cite โปรเจกต์เมื่อใช้งานในงานวิจัย บทความ หรือโปรเจกต์สาธารณะ
-
-
-**Privacy and security:** see [SECURITY.md](SECURITY.md). Before publishing changes, run `python3 tools/check_public_tree.py` after staging the intended files. The check is a basic safety net, not a guarantee that no private information is present.
+Happy racing! 🏎️
