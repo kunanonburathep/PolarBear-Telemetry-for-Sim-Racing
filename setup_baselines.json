@@ -1,0 +1,5787 @@
+{
+  "version": 1,
+  "season": 2026,
+  "team": "Red Bull Racing",
+  "conditions": "Dry",
+  "retrieved": "2026-12-31",
+  "method": "Small search-index sample from F1Laps, distinct URLs/authors/setup vectors within each circuit and session. Prefer wheel samples when at least three distinct ones are available; otherwise include all available inputs. Lower observed median per setting, not a tested combined setup, not representative of the full population. Range is observed min/max, not a recommended interval.",
+  "tracks": {
+    "0": {
+      "track": "Australia",
+      "Race": {
+        "count": 5,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 27,
+          "rear_wing": 25,
+          "on_diff": 60,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.02,
+          "rear_toe": 0.1,
+          "front_suspension": 37,
+          "rear_suspension": 11,
+          "front_arb": 10,
+          "rear_arb": 10,
+          "front_height": 24,
+          "rear_height": 49,
+          "brake_bias": 57,
+          "brake_pressure": 98,
+          "pressure_fl": 24.5,
+          "pressure_fr": 24.5,
+          "pressure_rl": 21.5,
+          "pressure_rr": 21.5
+        },
+        "ranges": {
+          "front_wing": [
+            22,
+            46
+          ],
+          "rear_wing": [
+            18,
+            33
+          ],
+          "on_diff": [
+            60,
+            75
+          ],
+          "off_diff": [
+            40,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.3
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            25,
+            41
+          ],
+          "rear_suspension": [
+            8,
+            16
+          ],
+          "front_arb": [
+            2,
+            15
+          ],
+          "rear_arb": [
+            4,
+            15
+          ],
+          "front_height": [
+            22,
+            25
+          ],
+          "rear_height": [
+            42,
+            52
+          ],
+          "brake_bias": [
+            53,
+            57
+          ],
+          "brake_pressure": [
+            96,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            21.3,
+            26.5
+          ],
+          "pressure_rr": [
+            21.3,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/australia/00b8b48a-93d7-487f-93f5-73479a791a23/",
+          "https://www.f1laps.com/f1-26/setups/australia/39de8f94-5172-49db-bfd0-d0863c223734/",
+          "https://www.f1laps.com/f1-26/setups/australia/96048044-a647-4a54-9d9d-cc9c0a56af25/",
+          "https://www.f1laps.com/f1-26/setups/australia/09767ac9-3e5a-4947-96da-66fe63b5f2d8/",
+          "https://www.f1laps.com/f1-26/setups/australia/1e1e5267-f99b-4bd9-a01c-642b9a3eb3c2/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 46,
+          "rear_wing": 27,
+          "on_diff": 100,
+          "off_diff": 35,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 19,
+          "front_arb": 2,
+          "rear_arb": 12,
+          "front_height": 22,
+          "rear_height": 45,
+          "brake_bias": 55,
+          "brake_pressure": 100,
+          "pressure_fl": 29.5,
+          "pressure_fr": 29.5,
+          "pressure_rl": 23,
+          "pressure_rr": 23
+        },
+        "ranges": {
+          "front_wing": [
+            40,
+            50
+          ],
+          "rear_wing": [
+            20,
+            33
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            10,
+            40
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0
+          ],
+          "rear_toe": [
+            0.1,
+            0.1
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            11,
+            20
+          ],
+          "front_arb": [
+            2,
+            5
+          ],
+          "rear_arb": [
+            9,
+            14
+          ],
+          "front_height": [
+            21,
+            22
+          ],
+          "rear_height": [
+            42,
+            45
+          ],
+          "brake_bias": [
+            54,
+            56
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            29.5,
+            29.5
+          ],
+          "pressure_fr": [
+            29.5,
+            29.5
+          ],
+          "pressure_rl": [
+            22,
+            26.5
+          ],
+          "pressure_rr": [
+            22,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/australia/d28d4896-7b1a-4c17-b584-fdad55084a2d/",
+          "https://www.f1laps.com/f1-26/setups/australia/ddca1928-67a7-4007-aa54-bc94acb2677c/",
+          "https://www.f1laps.com/f1-26/setups/australia/32f1d29f-f944-4bd5-88c0-eeca49cc79f2/"
+        ]
+      }
+    },
+    "2": {
+      "track": "China",
+      "Race": {
+        "count": 5,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 38,
+          "rear_wing": 25,
+          "on_diff": 60,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 37,
+          "rear_suspension": 17,
+          "front_arb": 13,
+          "rear_arb": 7,
+          "front_height": 22,
+          "rear_height": 46,
+          "brake_bias": 57,
+          "brake_pressure": 98,
+          "pressure_fl": 25.5,
+          "pressure_fr": 25.5,
+          "pressure_rl": 22,
+          "pressure_rr": 22
+        },
+        "ranges": {
+          "front_wing": [
+            0,
+            50
+          ],
+          "rear_wing": [
+            0,
+            35
+          ],
+          "on_diff": [
+            45,
+            100
+          ],
+          "off_diff": [
+            45,
+            65
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            34,
+            41
+          ],
+          "rear_suspension": [
+            8,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            3,
+            9
+          ],
+          "front_height": [
+            21,
+            25
+          ],
+          "rear_height": [
+            40,
+            52
+          ],
+          "brake_bias": [
+            56,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            23
+          ],
+          "pressure_rr": [
+            20.5,
+            23
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/china/0eb748cc-579a-428d-a2f1-eefd556318f4/",
+          "https://www.f1laps.com/f1-26/setups/china/53abdb5c-bed9-440b-b06d-45fcdfa41b01/",
+          "https://www.f1laps.com/f1-26/setups/china/552109b3-a6a4-469b-a5e3-bb362286f125/",
+          "https://www.f1laps.com/f1-26/setups/china/848b9954-b740-44c9-b125-0979ded633d4/",
+          "https://www.f1laps.com/f1-26/setups/china/fe1384d0-3da6-421a-9715-fd323a63730b/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 40,
+          "rear_wing": 34,
+          "on_diff": 70,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 37,
+          "rear_suspension": 16,
+          "front_arb": 5,
+          "rear_arb": 9,
+          "front_height": 22,
+          "rear_height": 43,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 29,
+          "pressure_fr": 29,
+          "pressure_rl": 22.6,
+          "pressure_rr": 21.9
+        },
+        "ranges": {
+          "front_wing": [
+            25,
+            50
+          ],
+          "rear_wing": [
+            25,
+            35
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            25,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            34,
+            41
+          ],
+          "rear_suspension": [
+            11,
+            32
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            5,
+            15
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            40,
+            52
+          ],
+          "brake_bias": [
+            53,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            23.2
+          ],
+          "pressure_rr": [
+            20.5,
+            23.2
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/china/1223d431-118f-47f9-b718-ad7726153416/",
+          "https://www.f1laps.com/f1-26/setups/china/1020dc80-7909-4b14-917f-0b0efe87c737/",
+          "https://www.f1laps.com/f1-26/setups/china/ee98a72c-d0c4-42b4-9c0c-4020adcb82c8/",
+          "https://www.f1laps.com/f1-26/setups/china/daec3b56-ca01-4ebc-b92e-44bb3a218de3/",
+          "https://www.f1laps.com/f1-26/setups/china/99be7822-802d-42e2-bced-1817247a677f/"
+        ]
+      }
+    },
+    "3": {
+      "track": "Bahrain",
+      "Race": {
+        "count": 4,
+        "wheel_count": 4,
+        "values": {
+          "front_wing": 27,
+          "rear_wing": 24,
+          "on_diff": 80,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 3,
+          "front_arb": 9,
+          "rear_arb": 16,
+          "front_height": 21,
+          "rear_height": 43,
+          "brake_bias": 55,
+          "brake_pressure": 100,
+          "pressure_fl": 24.7,
+          "pressure_fr": 24.7,
+          "pressure_rl": 21.9,
+          "pressure_rr": 21.9
+        },
+        "ranges": {
+          "front_wing": [
+            26,
+            50
+          ],
+          "rear_wing": [
+            20,
+            44
+          ],
+          "on_diff": [
+            75,
+            100
+          ],
+          "off_diff": [
+            30,
+            100
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.02
+          ],
+          "rear_toe": [
+            0.1,
+            0.12
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            2,
+            41
+          ],
+          "front_arb": [
+            4,
+            11
+          ],
+          "rear_arb": [
+            9,
+            19
+          ],
+          "front_height": [
+            20,
+            23
+          ],
+          "rear_height": [
+            40,
+            49
+          ],
+          "brake_bias": [
+            53,
+            58
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            23.3,
+            29.5
+          ],
+          "pressure_fr": [
+            23.3,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/bahrain/15962d50-b79f-4f1d-af18-45643b96181c/",
+          "https://www.f1laps.com/f1-26/setups/bahrain/22c516ba-cf58-4147-baa1-65e8d755a2fe/",
+          "https://www.f1laps.com/f1-26/setups/bahrain/9fd568e0-df98-44fa-8dde-31ded7eb470b/",
+          "https://www.f1laps.com/f1-26/setups/bahrain/0f7be7b6-ab85-4e32-ae67-ff14c71f0c32/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 50,
+          "on_diff": 100,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.04,
+          "rear_toe": 0.1,
+          "front_suspension": 33,
+          "rear_suspension": 41,
+          "front_arb": 18,
+          "rear_arb": 21,
+          "front_height": 20,
+          "rear_height": 42,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 25,
+          "pressure_fr": 25,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            25,
+            50
+          ],
+          "rear_wing": [
+            25,
+            50
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            10,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.2
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0.01,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            33,
+            37
+          ],
+          "rear_suspension": [
+            16,
+            41
+          ],
+          "front_arb": [
+            15,
+            18
+          ],
+          "rear_arb": [
+            8,
+            21
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            42,
+            52
+          ],
+          "brake_bias": [
+            54,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            25
+          ],
+          "pressure_fr": [
+            24.2,
+            25
+          ],
+          "pressure_rl": [
+            20.5,
+            22
+          ],
+          "pressure_rr": [
+            20.5,
+            22
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/bahrain/515a8bd7-a93a-4780-8a1f-bde9b21ebf59/",
+          "https://www.f1laps.com/f1-26/setups/bahrain/eba4217c-45cb-498e-b1c9-f7bbb676c169/",
+          "https://www.f1laps.com/f1-26/setups/bahrain/13f29c9d-3e78-41ad-894c-5fc3fd8a5999/",
+          "https://www.f1laps.com/f1-26/setups/bahrain/b29c24d8-4cd7-4b14-8fb2-6da3383f5674/",
+          "https://www.f1laps.com/f1-26/setups/bahrain/ca5ef2be-cd48-44ac-b630-b37a4ed5c162/"
+        ]
+      }
+    },
+    "4": {
+      "track": "Catalunya",
+      "Race": {
+        "count": 7,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 37,
+          "rear_wing": 29,
+          "on_diff": 75,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 37,
+          "rear_suspension": 18,
+          "front_arb": 9,
+          "rear_arb": 10,
+          "front_height": 22,
+          "rear_height": 48,
+          "brake_bias": 56,
+          "brake_pressure": 99,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 21,
+          "pressure_rr": 21
+        },
+        "ranges": {
+          "front_wing": [
+            30,
+            50
+          ],
+          "rear_wing": [
+            25,
+            36
+          ],
+          "on_diff": [
+            35,
+            100
+          ],
+          "off_diff": [
+            30,
+            100
+          ],
+          "front_camber": [
+            -3.5,
+            -3.3
+          ],
+          "rear_camber": [
+            -2,
+            -1.8
+          ],
+          "front_toe": [
+            0,
+            0.08
+          ],
+          "rear_toe": [
+            0.1,
+            0.18
+          ],
+          "front_suspension": [
+            28,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            26
+          ],
+          "front_arb": [
+            3,
+            15
+          ],
+          "rear_arb": [
+            4,
+            21
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            44,
+            51
+          ],
+          "brake_bias": [
+            50,
+            60
+          ],
+          "brake_pressure": [
+            95,
+            100
+          ],
+          "pressure_fl": [
+            23,
+            29.5
+          ],
+          "pressure_fr": [
+            23,
+            29.5
+          ],
+          "pressure_rl": [
+            20.9,
+            26.5
+          ],
+          "pressure_rr": [
+            20.9,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/spain/7b4ef44d-f771-47b9-b2f1-18932a833021/",
+          "https://www.f1laps.com/f1-26/setups/spain/59705337-b92b-479e-9a5f-9b725dfacbc8/",
+          "https://www.f1laps.com/f1-26/setups/spain/3b382a13-79d9-4773-959f-7210b346455f/",
+          "https://www.f1laps.com/f1-26/setups/spain/e52b7313-62a0-4987-8317-3f184bc56a5a/",
+          "https://www.f1laps.com/f1-26/setups/spain/abc0f3ff-cfb8-45ad-addd-d44b224faf4d/",
+          "https://www.f1laps.com/f1-26/setups/spain/05a59c44-1c40-450f-9084-c002562d6d00/",
+          "https://www.f1laps.com/f1-26/setups/spain/1907059b-9dc5-45d7-9ffe-c31f2371df8f/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 41,
+          "rear_wing": 36,
+          "on_diff": 100,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 38,
+          "rear_suspension": 17,
+          "front_arb": 15,
+          "rear_arb": 8,
+          "front_height": 22,
+          "rear_height": 44,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 20.9,
+          "pressure_rr": 20.9
+        },
+        "ranges": {
+          "front_wing": [
+            38,
+            50
+          ],
+          "rear_wing": [
+            31,
+            38
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            20,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.13
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            2,
+            17
+          ],
+          "front_arb": [
+            6,
+            15
+          ],
+          "rear_arb": [
+            6,
+            21
+          ],
+          "front_height": [
+            20,
+            24
+          ],
+          "rear_height": [
+            43,
+            53
+          ],
+          "brake_bias": [
+            52,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            21.3
+          ],
+          "pressure_rr": [
+            20.5,
+            21.3
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/spain/b97d9f59-29db-4c5f-accf-f3edcb18d204/",
+          "https://www.f1laps.com/f1-26/setups/spain/a6fbc11d-8fa7-4b42-8b77-26e10d244941/",
+          "https://www.f1laps.com/f1-26/setups/spain/8875069d-7b4c-406b-9e64-8f6111dc608f/",
+          "https://www.f1laps.com/f1-26/setups/spain/c8d01873-f74d-4e2b-b751-b9e73648bc2f/",
+          "https://www.f1laps.com/f1-26/setups/spain/5b120bfc-b284-4edb-a7ab-9d16e86afe0e/"
+        ]
+      }
+    },
+    "5": {
+      "track": "Monaco",
+      "Race": {
+        "count": 7,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 50,
+          "on_diff": 75,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 37,
+          "rear_suspension": 9,
+          "front_arb": 5,
+          "rear_arb": 5,
+          "front_height": 24,
+          "rear_height": 51,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 22.7,
+          "pressure_fr": 22.7,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            48,
+            50
+          ],
+          "rear_wing": [
+            48,
+            50
+          ],
+          "on_diff": [
+            25,
+            100
+          ],
+          "off_diff": [
+            20,
+            45
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.08
+          ],
+          "rear_toe": [
+            0.1,
+            0.18
+          ],
+          "front_suspension": [
+            31,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            3,
+            10
+          ],
+          "front_height": [
+            21,
+            28
+          ],
+          "rear_height": [
+            46,
+            56
+          ],
+          "brake_bias": [
+            55,
+            59
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            22.5,
+            25
+          ],
+          "pressure_fr": [
+            22.5,
+            25
+          ],
+          "pressure_rl": [
+            20.5,
+            20.5
+          ],
+          "pressure_rr": [
+            20.5,
+            20.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/monaco/37f2ff50-fb75-48ff-82cc-122689759ad0/",
+          "https://www.f1laps.com/f1-26/setups/monaco/5c0f6513-1eae-4f0e-b0ed-ef7f83fb1309/",
+          "https://www.f1laps.com/f1-26/setups/monaco/facff979-7ee5-4ff3-92bc-193f4509ee85/",
+          "https://www.f1laps.com/f1-26/setups/monaco/31f76bda-55a5-4ccb-a08a-b805e2f86638/",
+          "https://www.f1laps.com/f1-26/setups/monaco/0e01e17b-de0f-46f8-b88f-a162e255d34f/",
+          "https://www.f1laps.com/f1-26/setups/monaco/3fa7460c-1e75-4d1f-a18a-022776a2c2ea/",
+          "https://www.f1laps.com/f1-26/setups/monaco/dbd16cf2-c844-464f-a76e-f36a17cce8ed/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 50,
+          "on_diff": 100,
+          "off_diff": 20,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 1,
+          "front_arb": 1,
+          "rear_arb": 9,
+          "front_height": 21,
+          "rear_height": 51,
+          "brake_bias": 55,
+          "brake_pressure": 100,
+          "pressure_fl": 29.5,
+          "pressure_fr": 29.5,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            50,
+            50
+          ],
+          "rear_wing": [
+            50,
+            50
+          ],
+          "on_diff": [
+            100,
+            100
+          ],
+          "off_diff": [
+            20,
+            20
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0
+          ],
+          "rear_toe": [
+            0.1,
+            0.1
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            1
+          ],
+          "front_arb": [
+            1,
+            1
+          ],
+          "rear_arb": [
+            9,
+            9
+          ],
+          "front_height": [
+            21,
+            21
+          ],
+          "rear_height": [
+            51,
+            51
+          ],
+          "brake_bias": [
+            54,
+            56
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            22.5,
+            29.5
+          ],
+          "pressure_fr": [
+            22.5,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            20.5
+          ],
+          "pressure_rr": [
+            20.5,
+            20.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/monaco/cd34ba99-9541-4d35-95fc-739c401d9e3b/",
+          "https://www.f1laps.com/f1-26/setups/monaco/43a525be-ef50-43e0-aa43-e512ef0c9d62/",
+          "https://www.f1laps.com/f1-26/setups/monaco/996cf921-f17d-4758-bd48-ce7ddd91adf2/"
+        ]
+      }
+    },
+    "6": {
+      "track": "Canada",
+      "Race": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 32,
+          "on_diff": 100,
+          "off_diff": 20,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 1,
+          "front_arb": 1,
+          "rear_arb": 5,
+          "front_height": 21,
+          "rear_height": 45,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 28,
+          "pressure_fr": 28,
+          "pressure_rl": 25,
+          "pressure_rr": 24.5
+        },
+        "ranges": {
+          "front_wing": [
+            37,
+            50
+          ],
+          "rear_wing": [
+            25,
+            42
+          ],
+          "on_diff": [
+            65,
+            100
+          ],
+          "off_diff": [
+            10,
+            40
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0
+          ],
+          "rear_toe": [
+            0.1,
+            0.1
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            10
+          ],
+          "front_arb": [
+            1,
+            9
+          ],
+          "rear_arb": [
+            1,
+            7
+          ],
+          "front_height": [
+            20,
+            23
+          ],
+          "rear_height": [
+            44,
+            46
+          ],
+          "brake_bias": [
+            56,
+            57
+          ],
+          "brake_pressure": [
+            98,
+            100
+          ],
+          "pressure_fl": [
+            27.5,
+            29
+          ],
+          "pressure_fr": [
+            27,
+            29
+          ],
+          "pressure_rl": [
+            22,
+            26.5
+          ],
+          "pressure_rr": [
+            22,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/canada/8a7469ce-1a5e-40f7-abc2-b215db7c7b6d/",
+          "https://www.f1laps.com/f1-26/setups/canada/0bf6b081-211e-463e-8530-52ed2543dea9/",
+          "https://www.f1laps.com/f1-26/setups/canada/406e7fcf-9e28-46f5-bcd7-9b336161a5a0/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 24,
+          "on_diff": 100,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 38,
+          "rear_suspension": 17,
+          "front_arb": 1,
+          "rear_arb": 8,
+          "front_height": 21,
+          "rear_height": 46,
+          "brake_bias": 57,
+          "brake_pressure": 98,
+          "pressure_fl": 24.3,
+          "pressure_fr": 24.3,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            12,
+            50
+          ],
+          "rear_wing": [
+            12,
+            44
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            25,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            4,
+            8
+          ],
+          "front_height": [
+            20,
+            24
+          ],
+          "rear_height": [
+            44,
+            51
+          ],
+          "brake_bias": [
+            56,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24,
+            29.5
+          ],
+          "pressure_fr": [
+            24,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            21.5
+          ],
+          "pressure_rr": [
+            20.5,
+            21.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/canada/72a3280d-931a-4fb2-ab84-bff0e35e3a8d/",
+          "https://www.f1laps.com/f1-26/setups/canada/435e7ba1-eee5-463d-b6fb-c947576576cd/",
+          "https://www.f1laps.com/f1-26/setups/canada/3c473587-7cf4-401e-b6d6-41b7e2a2c523/"
+        ]
+      }
+    },
+    "7": {
+      "track": "Great Britain",
+      "Race": {
+        "count": 4,
+        "wheel_count": 4,
+        "values": {
+          "front_wing": 25,
+          "rear_wing": 15,
+          "on_diff": 60,
+          "off_diff": 35,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.02,
+          "rear_toe": 0.12,
+          "front_suspension": 37,
+          "rear_suspension": 10,
+          "front_arb": 10,
+          "rear_arb": 8,
+          "front_height": 23,
+          "rear_height": 49,
+          "brake_bias": 57,
+          "brake_pressure": 97,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 21.3,
+          "pressure_rr": 21.3
+        },
+        "ranges": {
+          "front_wing": [
+            14,
+            40
+          ],
+          "rear_wing": [
+            11,
+            25
+          ],
+          "on_diff": [
+            30,
+            100
+          ],
+          "off_diff": [
+            30,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            16
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            8,
+            18
+          ],
+          "front_height": [
+            21,
+            25
+          ],
+          "rear_height": [
+            48,
+            52
+          ],
+          "brake_bias": [
+            57,
+            60
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            23.7,
+            29.5
+          ],
+          "pressure_fr": [
+            23.7,
+            29.5
+          ],
+          "pressure_rl": [
+            21.3,
+            22.4
+          ],
+          "pressure_rr": [
+            21.3,
+            22.4
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/silverstone/a11080b9-692d-4574-8f29-34e8897676c5/",
+          "https://www.f1laps.com/f1-26/setups/silverstone/b2375c13-6ffa-47f4-aba8-e420e201d43b/",
+          "https://www.f1laps.com/f1-26/setups/silverstone/c591e900-0c70-4fe2-8fca-8ff1fddd1b76/",
+          "https://www.f1laps.com/f1-26/setups/silverstone/5ef52ebe-3cf5-425d-8e52-eec0ea9bdfc5/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 17,
+          "rear_wing": 10,
+          "on_diff": 100,
+          "off_diff": 25,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.01,
+          "rear_toe": 0.1,
+          "front_suspension": 38,
+          "rear_suspension": 5,
+          "front_arb": 4,
+          "rear_arb": 12,
+          "front_height": 22,
+          "rear_height": 49,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 29.5,
+          "pressure_fr": 29.5,
+          "pressure_rl": 23.4,
+          "pressure_rr": 23.4
+        },
+        "ranges": {
+          "front_wing": [
+            12,
+            45
+          ],
+          "rear_wing": [
+            0,
+            22
+          ],
+          "on_diff": [
+            80,
+            100
+          ],
+          "off_diff": [
+            25,
+            60
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.01
+          ],
+          "rear_toe": [
+            0.1,
+            0.12
+          ],
+          "front_suspension": [
+            20,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            20
+          ],
+          "front_arb": [
+            1,
+            5
+          ],
+          "rear_arb": [
+            6,
+            18
+          ],
+          "front_height": [
+            20,
+            22
+          ],
+          "rear_height": [
+            40,
+            50
+          ],
+          "brake_bias": [
+            53,
+            57
+          ],
+          "brake_pressure": [
+            99,
+            100
+          ],
+          "pressure_fl": [
+            25,
+            29.5
+          ],
+          "pressure_fr": [
+            25,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/silverstone/00bb7d76-97a9-4018-8199-ff37a0b93d32/",
+          "https://www.f1laps.com/f1-26/setups/silverstone/0862d288-69df-429a-9b31-1830e999f95f/",
+          "https://www.f1laps.com/f1-26/setups/silverstone/c0b1eb5e-bbf0-4048-b017-b2d86e73e4c9/",
+          "https://www.f1laps.com/f1-26/setups/silverstone/b84807de-2c99-4cab-a1fb-87a728992a07/",
+          "https://www.f1laps.com/f1-26/setups/silverstone/92aa113b-cd43-42a4-8ea8-f3d654b35887/"
+        ]
+      }
+    },
+    "9": {
+      "track": "Hungary",
+      "Race": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 45,
+          "on_diff": 100,
+          "off_diff": 20,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 4,
+          "front_arb": 9,
+          "rear_arb": 15,
+          "front_height": 21,
+          "rear_height": 48,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 28.4,
+          "pressure_fr": 28.4,
+          "pressure_rl": 23.5,
+          "pressure_rr": 23.5
+        },
+        "ranges": {
+          "front_wing": [
+            36,
+            50
+          ],
+          "rear_wing": [
+            36,
+            50
+          ],
+          "on_diff": [
+            50,
+            100
+          ],
+          "off_diff": [
+            10,
+            30
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0
+          ],
+          "rear_toe": [
+            0.1,
+            0.1
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            3,
+            17
+          ],
+          "rear_arb": [
+            1,
+            21
+          ],
+          "front_height": [
+            20,
+            23
+          ],
+          "rear_height": [
+            43,
+            49
+          ],
+          "brake_bias": [
+            54,
+            58
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            28,
+            29.5
+          ],
+          "pressure_fr": [
+            28,
+            29.5
+          ],
+          "pressure_rl": [
+            21.7,
+            26.5
+          ],
+          "pressure_rr": [
+            21.7,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/hungary/2a9e5eae-61ae-477f-aab6-e554a3c79fbb/",
+          "https://www.f1laps.com/f1-26/setups/hungary/564013ab-b417-4906-8e68-e430ba147feb/",
+          "https://www.f1laps.com/f1-26/setups/hungary/1bceb3dc-9c5f-4cb6-8831-d11056f255f2/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 50,
+          "on_diff": 100,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 17,
+          "front_arb": 3,
+          "rear_arb": 21,
+          "front_height": 21,
+          "rear_height": 43,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 28,
+          "pressure_fr": 27.7,
+          "pressure_rl": 23.5,
+          "pressure_rr": 23.5
+        },
+        "ranges": {
+          "front_wing": [
+            38,
+            50
+          ],
+          "rear_wing": [
+            38,
+            50
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            25,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.13
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            8,
+            21
+          ],
+          "front_height": [
+            19,
+            24
+          ],
+          "rear_height": [
+            40,
+            53
+          ],
+          "brake_bias": [
+            52,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.9,
+            26.5
+          ],
+          "pressure_rr": [
+            20.9,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/hungary/36b1268d-12fc-4cdc-8571-e468f282d03d/",
+          "https://www.f1laps.com/f1-26/setups/hungary/5a3a8ad2-155b-4ce6-93de-53a009e10d5a/",
+          "https://www.f1laps.com/f1-26/setups/hungary/fd3f4ec2-fe7b-4415-8c9d-6d31a087d474/",
+          "https://www.f1laps.com/f1-26/setups/hungary/831442c2-9812-4714-903c-7a63946d8927/",
+          "https://www.f1laps.com/f1-26/setups/hungary/9b925859-eea5-4e16-910e-6dfef60bc071/"
+        ]
+      }
+    },
+    "10": {
+      "track": "Belgium",
+      "Race": {
+        "count": 5,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 12,
+          "rear_wing": 12,
+          "on_diff": 60,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.04,
+          "rear_toe": 0.15,
+          "front_suspension": 37,
+          "rear_suspension": 16,
+          "front_arb": 15,
+          "rear_arb": 8,
+          "front_height": 24,
+          "rear_height": 49,
+          "brake_bias": 57,
+          "brake_pressure": 97,
+          "pressure_fl": 24.3,
+          "pressure_fr": 24.3,
+          "pressure_rl": 21.5,
+          "pressure_rr": 21.5
+        },
+        "ranges": {
+          "front_wing": [
+            3,
+            25
+          ],
+          "rear_wing": [
+            0,
+            25
+          ],
+          "on_diff": [
+            30,
+            100
+          ],
+          "off_diff": [
+            25,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            19
+          ],
+          "front_arb": [
+            5,
+            16
+          ],
+          "rear_arb": [
+            8,
+            20
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            48,
+            52
+          ],
+          "brake_bias": [
+            54,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            21.3,
+            26.5
+          ],
+          "pressure_rr": [
+            21.3,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/spa/be862488-e98b-4413-a5ed-79870dfbc748/",
+          "https://www.f1laps.com/f1-26/setups/spa/639ce344-32fb-4915-8793-793c0c761d0b/",
+          "https://www.f1laps.com/f1-26/setups/spa/100de724-e698-415a-bf8d-39c086028281/",
+          "https://www.f1laps.com/f1-26/setups/spa/73a7ee49-1bc6-4405-968a-6a9a1cb25795/",
+          "https://www.f1laps.com/f1-26/setups/spa/b9c829a8-dec3-4386-bca7-f9daa89e4b44/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 7,
+          "rear_wing": 2,
+          "on_diff": 100,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.02,
+          "rear_toe": 0.13,
+          "front_suspension": 40,
+          "rear_suspension": 1,
+          "front_arb": 5,
+          "rear_arb": 20,
+          "front_height": 22,
+          "rear_height": 40,
+          "brake_bias": 53,
+          "brake_pressure": 100,
+          "pressure_fl": 29.5,
+          "pressure_fr": 29.5,
+          "pressure_rl": 21.5,
+          "pressure_rr": 21.5
+        },
+        "ranges": {
+          "front_wing": [
+            7,
+            12
+          ],
+          "rear_wing": [
+            2,
+            12
+          ],
+          "on_diff": [
+            30,
+            100
+          ],
+          "off_diff": [
+            25,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            19
+          ],
+          "front_arb": [
+            5,
+            15
+          ],
+          "rear_arb": [
+            8,
+            20
+          ],
+          "front_height": [
+            21,
+            25
+          ],
+          "rear_height": [
+            40,
+            49
+          ],
+          "brake_bias": [
+            53,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.3,
+            29.5
+          ],
+          "pressure_fr": [
+            24.3,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/spa/4ed20699-174f-4f42-905c-4f7421a4db8a/",
+          "https://www.f1laps.com/f1-26/setups/spa/f1e7560e-eb48-4611-8d48-b5b19f5aa5af/",
+          "https://www.f1laps.com/f1-26/setups/spa/2c42193d-ef4e-4941-bebd-33e262a3b7c5/"
+        ]
+      }
+    },
+    "11": {
+      "track": "Monza",
+      "Race": {
+        "count": 3,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 0,
+          "rear_wing": 0,
+          "on_diff": 60,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.02,
+          "rear_toe": 0.12,
+          "front_suspension": 37,
+          "rear_suspension": 17,
+          "front_arb": 15,
+          "rear_arb": 7,
+          "front_height": 21,
+          "rear_height": 50,
+          "brake_bias": 57,
+          "brake_pressure": 97,
+          "pressure_fl": 24.5,
+          "pressure_fr": 24.5,
+          "pressure_rl": 22,
+          "pressure_rr": 22
+        },
+        "ranges": {
+          "front_wing": [
+            0,
+            9
+          ],
+          "rear_wing": [
+            0,
+            0
+          ],
+          "on_diff": [
+            45,
+            100
+          ],
+          "off_diff": [
+            30,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0.01,
+            0.02
+          ],
+          "rear_toe": [
+            0.11,
+            0.12
+          ],
+          "front_suspension": [
+            37,
+            38
+          ],
+          "rear_suspension": [
+            3,
+            17
+          ],
+          "front_arb": [
+            5,
+            15
+          ],
+          "rear_arb": [
+            7,
+            15
+          ],
+          "front_height": [
+            21,
+            23
+          ],
+          "rear_height": [
+            49,
+            50
+          ],
+          "brake_bias": [
+            56,
+            59
+          ],
+          "brake_pressure": [
+            97,
+            99
+          ],
+          "pressure_fl": [
+            24.5,
+            29.5
+          ],
+          "pressure_fr": [
+            24.5,
+            29.5
+          ],
+          "pressure_rl": [
+            22,
+            26.5
+          ],
+          "pressure_rr": [
+            22,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/monza/23c0395a-64a8-4733-9da6-8c252bbb6b4e/",
+          "https://www.f1laps.com/f1-26/setups/monza/1ba9ad00-1a3e-4d1a-b3ed-c34e381cfa8e/",
+          "https://www.f1laps.com/f1-26/setups/monza/49f3ebf9-13eb-4c43-abab-bcf0b5eb75c0/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 3,
+          "rear_wing": 0,
+          "on_diff": 100,
+          "off_diff": 10,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 1,
+          "front_arb": 1,
+          "rear_arb": 21,
+          "front_height": 21,
+          "rear_height": 40,
+          "brake_bias": 54,
+          "brake_pressure": 100,
+          "pressure_fl": 29.5,
+          "pressure_fr": 29.5,
+          "pressure_rl": 26.5,
+          "pressure_rr": 26.5
+        },
+        "ranges": {
+          "front_wing": [
+            3,
+            3
+          ],
+          "rear_wing": [
+            0,
+            0
+          ],
+          "on_diff": [
+            80,
+            100
+          ],
+          "off_diff": [
+            10,
+            20
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0
+          ],
+          "rear_toe": [
+            0.1,
+            0.1
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            1
+          ],
+          "front_arb": [
+            1,
+            8
+          ],
+          "rear_arb": [
+            21,
+            21
+          ],
+          "front_height": [
+            20,
+            21
+          ],
+          "rear_height": [
+            40,
+            48
+          ],
+          "brake_bias": [
+            53,
+            55
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            29.5,
+            29.5
+          ],
+          "pressure_fr": [
+            29.5,
+            29.5
+          ],
+          "pressure_rl": [
+            26.5,
+            26.5
+          ],
+          "pressure_rr": [
+            26.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/monza/cdd51fd4-07bc-454f-bbb3-ded22da750b2/",
+          "https://www.f1laps.com/f1-26/setups/monza/53816e70-2869-4b03-aa98-b256c45f48ff/",
+          "https://www.f1laps.com/f1-26/setups/monza/b7b3e861-b6b8-49aa-ab85-7d696219f51c/"
+        ]
+      }
+    },
+    "12": {
+      "track": "Singapore",
+      "Race": {
+        "count": 4,
+        "wheel_count": 4,
+        "values": {
+          "front_wing": 48,
+          "rear_wing": 39,
+          "on_diff": 85,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 10,
+          "front_arb": 4,
+          "rear_arb": 6,
+          "front_height": 21,
+          "rear_height": 44,
+          "brake_bias": 56,
+          "brake_pressure": 98,
+          "pressure_fl": 26,
+          "pressure_fr": 26,
+          "pressure_rl": 20.9,
+          "pressure_rr": 20.9
+        },
+        "ranges": {
+          "front_wing": [
+            38,
+            50
+          ],
+          "rear_wing": [
+            38,
+            50
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            20,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.13
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            1,
+            21
+          ],
+          "front_height": [
+            20,
+            24
+          ],
+          "rear_height": [
+            40,
+            53
+          ],
+          "brake_bias": [
+            54,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/singapore/011a0dab-98dd-4ed7-9263-7984806be7eb/",
+          "https://www.f1laps.com/f1-26/setups/singapore/2bdcf762-b53c-499c-9b5f-15b0695876f3/",
+          "https://www.f1laps.com/f1-26/setups/singapore/81ac165e-2a4c-4d55-b2f5-c390ace25e81/",
+          "https://www.f1laps.com/f1-26/setups/singapore/2deda25b-46b7-4ce8-971e-43033560201e/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 49,
+          "on_diff": 100,
+          "off_diff": 25,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 4,
+          "front_arb": 4,
+          "rear_arb": 12,
+          "front_height": 21,
+          "rear_height": 48,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 23.7,
+          "pressure_fr": 23.7,
+          "pressure_rl": 21.6,
+          "pressure_rr": 21.6
+        },
+        "ranges": {
+          "front_wing": [
+            50,
+            50
+          ],
+          "rear_wing": [
+            45,
+            50
+          ],
+          "on_diff": [
+            100,
+            100
+          ],
+          "off_diff": [
+            10,
+            25
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.01
+          ],
+          "rear_toe": [
+            0.1,
+            0.11
+          ],
+          "front_suspension": [
+            38,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            10
+          ],
+          "front_arb": [
+            1,
+            5
+          ],
+          "rear_arb": [
+            6,
+            12
+          ],
+          "front_height": [
+            19,
+            22
+          ],
+          "rear_height": [
+            40,
+            48
+          ],
+          "brake_bias": [
+            54,
+            56
+          ],
+          "brake_pressure": [
+            99,
+            100
+          ],
+          "pressure_fl": [
+            22.5,
+            29.5
+          ],
+          "pressure_fr": [
+            22.5,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            22
+          ],
+          "pressure_rr": [
+            20.5,
+            22
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/singapore/55812ffb-4f84-432b-bb30-5b5f3e5d64f3/",
+          "https://www.f1laps.com/f1-26/setups/singapore/9e07af8e-8585-4c5a-ab0b-826d58d01c51/",
+          "https://www.f1laps.com/f1-26/setups/singapore/f58c4861-fa3b-43a3-8020-0be85f0a1f5c/"
+        ]
+      }
+    },
+    "13": {
+      "track": "Japan",
+      "Race": {
+        "count": 6,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 38,
+          "rear_wing": 22,
+          "on_diff": 75,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 40,
+          "rear_suspension": 15,
+          "front_arb": 1,
+          "rear_arb": 8,
+          "front_height": 22,
+          "rear_height": 45,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 27.5,
+          "pressure_fr": 27.5,
+          "pressure_rl": 22,
+          "pressure_rr": 22
+        },
+        "ranges": {
+          "front_wing": [
+            30,
+            40
+          ],
+          "rear_wing": [
+            20,
+            38
+          ],
+          "on_diff": [
+            55,
+            100
+          ],
+          "off_diff": [
+            40,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.13
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            9,
+            17
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            4,
+            19
+          ],
+          "front_height": [
+            20,
+            24
+          ],
+          "rear_height": [
+            44,
+            53
+          ],
+          "brake_bias": [
+            55,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            23.5,
+            28.8
+          ],
+          "pressure_fr": [
+            23.5,
+            28.8
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/japan/4eed5a12-8804-4028-89d1-361e8f1e3a33/",
+          "https://www.f1laps.com/f1-26/setups/japan/aa5b2637-e6d6-4715-aa05-da0e71433df1/",
+          "https://www.f1laps.com/f1-26/setups/japan/e840db47-8378-4d42-bf16-7c8ac68cdc41/",
+          "https://www.f1laps.com/f1-26/setups/japan/2fc7ee6d-7ca3-4202-b320-73a01de729bb/",
+          "https://www.f1laps.com/f1-26/setups/japan/8af81abe-a622-4c5a-bcba-772bf4b61ea0/",
+          "https://www.f1laps.com/f1-26/setups/japan/f187de0a-73dd-47fd-8790-cbda261ad8ad/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 40,
+          "rear_wing": 21,
+          "on_diff": 90,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 40,
+          "rear_suspension": 16,
+          "front_arb": 1,
+          "rear_arb": 8,
+          "front_height": 22,
+          "rear_height": 45,
+          "brake_bias": 55,
+          "brake_pressure": 100,
+          "pressure_fl": 27.8,
+          "pressure_fr": 27.8,
+          "pressure_rl": 21.3,
+          "pressure_rr": 21.3
+        },
+        "ranges": {
+          "front_wing": [
+            21,
+            45
+          ],
+          "rear_wing": [
+            16,
+            28
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            40,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            21,
+            41
+          ],
+          "rear_suspension": [
+            10,
+            34
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            6,
+            16
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            44,
+            52
+          ],
+          "brake_bias": [
+            54,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/japan/e15a9167-524c-49f1-a899-f9969f6729c0/",
+          "https://www.f1laps.com/f1-26/setups/japan/749e3b4b-3e6c-48ee-aa54-af2f5ebd9069/",
+          "https://www.f1laps.com/f1-26/setups/japan/c06e6fd3-a815-470a-972a-ed3b8c9424df/",
+          "https://www.f1laps.com/f1-26/setups/japan/eed2ec23-b994-41a9-b619-869acad2baee/",
+          "https://www.f1laps.com/f1-26/setups/japan/d54e7cc3-f051-4288-b5c6-51978c7cbf17/"
+        ]
+      }
+    },
+    "14": {
+      "track": "Abu Dhabi",
+      "Race": {
+        "count": 4,
+        "wheel_count": 4,
+        "values": {
+          "front_wing": 27,
+          "rear_wing": 25,
+          "on_diff": 60,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 37,
+          "rear_suspension": 13,
+          "front_arb": 3,
+          "rear_arb": 8,
+          "front_height": 24,
+          "rear_height": 44,
+          "brake_bias": 55,
+          "brake_pressure": 97,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 21.3,
+          "pressure_rr": 21.3
+        },
+        "ranges": {
+          "front_wing": [
+            25,
+            50
+          ],
+          "rear_wing": [
+            25,
+            40
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            25,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            3,
+            16
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            5,
+            11
+          ],
+          "front_height": [
+            21,
+            25
+          ],
+          "rear_height": [
+            43,
+            52
+          ],
+          "brake_bias": [
+            51,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.8,
+            21.5
+          ],
+          "pressure_rr": [
+            20.8,
+            21.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/abudhabi/56667c11-4b7d-4b4f-830b-ca6e659b8907/",
+          "https://www.f1laps.com/f1-26/setups/abudhabi/672b932b-9cb9-4a79-99cd-d5f8853b416f/",
+          "https://www.f1laps.com/f1-26/setups/abudhabi/60788f65-b7ad-4fe4-b24b-be1b56ebd976/",
+          "https://www.f1laps.com/f1-26/setups/abudhabi/72be2fb2-4a4c-4cd2-8dfb-c504abb051ee/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 45,
+          "rear_wing": 23,
+          "on_diff": 100,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 13,
+          "front_arb": 14,
+          "rear_arb": 5,
+          "front_height": 21,
+          "rear_height": 44,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 25.5,
+          "pressure_fr": 25.5,
+          "pressure_rl": 21.2,
+          "pressure_rr": 21.2
+        },
+        "ranges": {
+          "front_wing": [
+            22,
+            50
+          ],
+          "rear_wing": [
+            20,
+            30
+          ],
+          "on_diff": [
+            50,
+            100
+          ],
+          "off_diff": [
+            20,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.14
+          ],
+          "front_suspension": [
+            36,
+            41
+          ],
+          "rear_suspension": [
+            8,
+            16
+          ],
+          "front_arb": [
+            5,
+            18
+          ],
+          "rear_arb": [
+            1,
+            7
+          ],
+          "front_height": [
+            19,
+            23
+          ],
+          "rear_height": [
+            42,
+            51
+          ],
+          "brake_bias": [
+            54,
+            57
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            24.4,
+            27.5
+          ],
+          "pressure_fr": [
+            24.4,
+            27.5
+          ],
+          "pressure_rl": [
+            20.5,
+            22
+          ],
+          "pressure_rr": [
+            20.5,
+            22
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/abudhabi/18dcc506-cb43-49c0-8146-d79662a088ea/",
+          "https://www.f1laps.com/f1-26/setups/abudhabi/1514c9eb-5a5b-4268-baf6-2da073931a87/",
+          "https://www.f1laps.com/f1-26/setups/abudhabi/78092881-3cf5-4825-b085-be98348f21a9/"
+        ]
+      }
+    },
+    "15": {
+      "track": "Austin",
+      "Race": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 38,
+          "on_diff": 90,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 35,
+          "rear_suspension": 41,
+          "front_arb": 15,
+          "rear_arb": 9,
+          "front_height": 19,
+          "rear_height": 46,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 28,
+          "pressure_fr": 28,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            46,
+            50
+          ],
+          "rear_wing": [
+            36,
+            40
+          ],
+          "on_diff": [
+            50,
+            100
+          ],
+          "off_diff": [
+            40,
+            40
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.01
+          ],
+          "rear_toe": [
+            0.1,
+            0.11
+          ],
+          "front_suspension": [
+            34,
+            41
+          ],
+          "rear_suspension": [
+            11,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            5,
+            21
+          ],
+          "front_height": [
+            18,
+            21
+          ],
+          "rear_height": [
+            44,
+            48
+          ],
+          "brake_bias": [
+            56,
+            57
+          ],
+          "brake_pressure": [
+            99,
+            100
+          ],
+          "pressure_fl": [
+            27.5,
+            28
+          ],
+          "pressure_fr": [
+            27.5,
+            28
+          ],
+          "pressure_rl": [
+            20.5,
+            22.5
+          ],
+          "pressure_rr": [
+            20.5,
+            22.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/usa/7af23de0-c1d5-459b-ba49-ce63b926fa34/",
+          "https://www.f1laps.com/f1-26/setups/usa/5f9397da-b7f4-4c66-b131-14d45ba3fead/",
+          "https://www.f1laps.com/f1-26/setups/usa/38a68e77-3726-4044-a256-b1c9989af612/"
+        ]
+      },
+      "Time Trial": {
+        "count": 4,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 41,
+          "rear_wing": 36,
+          "on_diff": 100,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 35,
+          "rear_suspension": 11,
+          "front_arb": 15,
+          "rear_arb": 8,
+          "front_height": 20,
+          "rear_height": 44,
+          "brake_bias": 56,
+          "brake_pressure": 99,
+          "pressure_fl": 28,
+          "pressure_fr": 28,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            38,
+            50
+          ],
+          "rear_wing": [
+            34,
+            40
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            15,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.13
+          ],
+          "front_suspension": [
+            34,
+            41
+          ],
+          "rear_suspension": [
+            3,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            5,
+            21
+          ],
+          "front_height": [
+            19,
+            24
+          ],
+          "rear_height": [
+            40,
+            53
+          ],
+          "brake_bias": [
+            53,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            22.5
+          ],
+          "pressure_rr": [
+            20.5,
+            22.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/usa/e89cbd24-99a0-4d80-9074-aca2afd0fd0c/",
+          "https://www.f1laps.com/f1-26/setups/usa/d02ac0da-fd4a-4ce0-af64-56574d54a616/",
+          "https://www.f1laps.com/f1-26/setups/usa/11efd5ad-427b-4833-b411-e3a33b24a4d5/",
+          "https://www.f1laps.com/f1-26/setups/usa/3158de67-ecdf-4715-821b-b971ba343499/"
+        ]
+      }
+    },
+    "16": {
+      "track": "Brazil",
+      "Race": {
+        "count": 4,
+        "wheel_count": 4,
+        "values": {
+          "front_wing": 14,
+          "rear_wing": 11,
+          "on_diff": 85,
+          "off_diff": 35,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.02,
+          "rear_toe": 0.12,
+          "front_suspension": 40,
+          "rear_suspension": 10,
+          "front_arb": 5,
+          "rear_arb": 10,
+          "front_height": 22,
+          "rear_height": 46,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 21.3,
+          "pressure_rr": 21.3
+        },
+        "ranges": {
+          "front_wing": [
+            7,
+            47
+          ],
+          "rear_wing": [
+            2,
+            25
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            30,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            16
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            8,
+            20
+          ],
+          "front_height": [
+            22,
+            25
+          ],
+          "rear_height": [
+            40,
+            52
+          ],
+          "brake_bias": [
+            53,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            23.7,
+            29.5
+          ],
+          "pressure_fr": [
+            23.7,
+            29.5
+          ],
+          "pressure_rl": [
+            21,
+            26.5
+          ],
+          "pressure_rr": [
+            21,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/brazil/368dde5e-5832-4adc-80d3-03c2d0616b35/",
+          "https://www.f1laps.com/f1-26/setups/brazil/b965db2d-7c93-40e6-b5e4-66d3754cfbfb/",
+          "https://www.f1laps.com/f1-26/setups/brazil/12b42b3a-aaad-409e-9df6-19827dee0a82/",
+          "https://www.f1laps.com/f1-26/setups/brazil/0df34a47-ce20-414a-b6cf-b15aa187effe/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 26,
+          "rear_wing": 25,
+          "on_diff": 70,
+          "off_diff": 35,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 16,
+          "front_arb": 14,
+          "rear_arb": 8,
+          "front_height": 21,
+          "rear_height": 50,
+          "brake_bias": 55,
+          "brake_pressure": 98,
+          "pressure_fl": 29.5,
+          "pressure_fr": 29.5,
+          "pressure_rl": 21.3,
+          "pressure_rr": 21.3
+        },
+        "ranges": {
+          "front_wing": [
+            25,
+            50
+          ],
+          "rear_wing": [
+            25,
+            28
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            25,
+            50
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            4,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            4,
+            18
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            44,
+            52
+          ],
+          "brake_bias": [
+            52,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/brazil/a5b3cc4a-8ba4-4b5a-97ef-40bd7b0848f5/",
+          "https://www.f1laps.com/f1-26/setups/brazil/26be501b-c638-4d6b-bcd5-767da41c9855/",
+          "https://www.f1laps.com/f1-26/setups/brazil/56bac12c-c8c7-4a5e-bbd5-7a4dce14f8da/"
+        ]
+      }
+    },
+    "17": {
+      "track": "Austria",
+      "Race": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 35,
+          "rear_wing": 20,
+          "on_diff": 90,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 10,
+          "front_arb": 1,
+          "rear_arb": 18,
+          "front_height": 23,
+          "rear_height": 48,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 23.7,
+          "pressure_fr": 23.7,
+          "pressure_rl": 22.4,
+          "pressure_rr": 22.4
+        },
+        "ranges": {
+          "front_wing": [
+            14,
+            50
+          ],
+          "rear_wing": [
+            11,
+            24
+          ],
+          "on_diff": [
+            85,
+            100
+          ],
+          "off_diff": [
+            35,
+            45
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.02
+          ],
+          "rear_toe": [
+            0.1,
+            0.12
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            5,
+            10
+          ],
+          "front_arb": [
+            1,
+            10
+          ],
+          "rear_arb": [
+            10,
+            18
+          ],
+          "front_height": [
+            22,
+            23
+          ],
+          "rear_height": [
+            47,
+            49
+          ],
+          "brake_bias": [
+            55,
+            58
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            22.5,
+            27
+          ],
+          "pressure_fr": [
+            22.5,
+            26.5
+          ],
+          "pressure_rl": [
+            20.5,
+            24.5
+          ],
+          "pressure_rr": [
+            20.5,
+            24
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/austria/756ee1f0-3a33-4c36-b5de-0027cc6bcaba/",
+          "https://www.f1laps.com/f1-26/setups/austria/10d43cd7-a7fd-467f-bee9-e528c5908670/",
+          "https://www.f1laps.com/f1-26/setups/austria/0e14a798-fe7d-4799-9dc9-ee5d57739aab/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 35,
+          "rear_wing": 18,
+          "on_diff": 100,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 17,
+          "front_arb": 11,
+          "rear_arb": 15,
+          "front_height": 23,
+          "rear_height": 49,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 24,
+          "pressure_fr": 24,
+          "pressure_rl": 23,
+          "pressure_rr": 23
+        },
+        "ranges": {
+          "front_wing": [
+            26,
+            50
+          ],
+          "rear_wing": [
+            15,
+            20
+          ],
+          "on_diff": [
+            100,
+            100
+          ],
+          "off_diff": [
+            30,
+            40
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.01
+          ],
+          "rear_toe": [
+            0.1,
+            0.12
+          ],
+          "front_suspension": [
+            38,
+            41
+          ],
+          "rear_suspension": [
+            5,
+            17
+          ],
+          "front_arb": [
+            1,
+            21
+          ],
+          "rear_arb": [
+            10,
+            21
+          ],
+          "front_height": [
+            22,
+            24
+          ],
+          "rear_height": [
+            48,
+            50
+          ],
+          "brake_bias": [
+            55,
+            58
+          ],
+          "brake_pressure": [
+            99,
+            100
+          ],
+          "pressure_fl": [
+            24,
+            27
+          ],
+          "pressure_fr": [
+            24,
+            26.5
+          ],
+          "pressure_rl": [
+            20.5,
+            24.5
+          ],
+          "pressure_rr": [
+            20.5,
+            24
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/austria/6c63941a-a249-4d3d-9423-a38f3e19ff6e/",
+          "https://www.f1laps.com/f1-26/setups/austria/82cefb3e-7a63-43e5-b579-f8c4fae8be4a/",
+          "https://www.f1laps.com/f1-26/setups/austria/9b23b994-45e0-4515-9e50-668d13673b1b/"
+        ]
+      }
+    },
+    "19": {
+      "track": "Mexico",
+      "Race": {
+        "count": 4,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 38,
+          "rear_wing": 36,
+          "on_diff": 60,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.02,
+          "rear_toe": 0.12,
+          "front_suspension": 37,
+          "rear_suspension": 11,
+          "front_arb": 10,
+          "rear_arb": 10,
+          "front_height": 23,
+          "rear_height": 49,
+          "brake_bias": 57,
+          "brake_pressure": 97,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 20.9,
+          "pressure_rr": 20.9
+        },
+        "ranges": {
+          "front_wing": [
+            36,
+            50
+          ],
+          "rear_wing": [
+            34,
+            38
+          ],
+          "on_diff": [
+            35,
+            100
+          ],
+          "off_diff": [
+            35,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.5
+          ],
+          "front_toe": [
+            0,
+            0.08
+          ],
+          "rear_toe": [
+            0.1,
+            0.18
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            3,
+            19
+          ],
+          "front_arb": [
+            6,
+            15
+          ],
+          "rear_arb": [
+            8,
+            17
+          ],
+          "front_height": [
+            23,
+            25
+          ],
+          "rear_height": [
+            46,
+            53
+          ],
+          "brake_bias": [
+            57,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            23.3,
+            24.2
+          ],
+          "pressure_fr": [
+            23.3,
+            24.2
+          ],
+          "pressure_rl": [
+            20.5,
+            21.8
+          ],
+          "pressure_rr": [
+            20.5,
+            21.8
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/mexico/2a0afe1a-aff6-4257-ad65-77cca0fb9dda/",
+          "https://www.f1laps.com/f1-26/setups/mexico/61e07d58-dd9b-499e-ac37-cc25cb6e7851/",
+          "https://www.f1laps.com/f1-26/setups/mexico/9b78dc1d-151f-414a-8873-7671378b4c68/",
+          "https://www.f1laps.com/f1-26/setups/mexico/0cee57a1-876a-4dea-b0a6-e28e426ea8af/"
+        ]
+      },
+      "Time Trial": {
+        "count": 4,
+        "wheel_count": 4,
+        "values": {
+          "front_wing": 36,
+          "rear_wing": 36,
+          "on_diff": 55,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -1.9,
+          "front_toe": 0.04,
+          "rear_toe": 0.13,
+          "front_suspension": 37,
+          "rear_suspension": 17,
+          "front_arb": 15,
+          "rear_arb": 10,
+          "front_height": 24,
+          "rear_height": 51,
+          "brake_bias": 57,
+          "brake_pressure": 97,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 20.9,
+          "pressure_rr": 20.9
+        },
+        "ranges": {
+          "front_wing": [
+            36,
+            50
+          ],
+          "rear_wing": [
+            34,
+            38
+          ],
+          "on_diff": [
+            35,
+            100
+          ],
+          "off_diff": [
+            40,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.5
+          ],
+          "front_toe": [
+            0,
+            0.08
+          ],
+          "rear_toe": [
+            0.1,
+            0.18
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            11,
+            19
+          ],
+          "front_arb": [
+            6,
+            15
+          ],
+          "rear_arb": [
+            8,
+            11
+          ],
+          "front_height": [
+            23,
+            25
+          ],
+          "rear_height": [
+            46,
+            53
+          ],
+          "brake_bias": [
+            57,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            24.2
+          ],
+          "pressure_fr": [
+            24.2,
+            24.2
+          ],
+          "pressure_rl": [
+            20.5,
+            20.9
+          ],
+          "pressure_rr": [
+            20.5,
+            20.9
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/mexico/45e6d484-7ac6-4ddb-9afa-57f8a138d7b3/",
+          "https://www.f1laps.com/f1-26/setups/mexico/2e502663-7114-452c-8b7e-625ff69797cb/",
+          "https://www.f1laps.com/f1-26/setups/mexico/6f802090-f1fc-49de-b954-1c57b856de70/",
+          "https://www.f1laps.com/f1-26/setups/mexico/c4846c0c-7b9b-42ff-bd11-5f521b97baf2/"
+        ]
+      }
+    },
+    "20": {
+      "track": "Azerbaijan",
+      "Race": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 14,
+          "rear_wing": 7,
+          "on_diff": 100,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 5,
+          "front_arb": 10,
+          "rear_arb": 14,
+          "front_height": 23,
+          "rear_height": 45,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 27,
+          "pressure_fr": 27,
+          "pressure_rl": 22.4,
+          "pressure_rr": 23.5
+        },
+        "ranges": {
+          "front_wing": [
+            11,
+            20
+          ],
+          "rear_wing": [
+            5,
+            11
+          ],
+          "on_diff": [
+            85,
+            100
+          ],
+          "off_diff": [
+            10,
+            35
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.02
+          ],
+          "rear_toe": [
+            0.1,
+            0.12
+          ],
+          "front_suspension": [
+            35,
+            41
+          ],
+          "rear_suspension": [
+            3,
+            10
+          ],
+          "front_arb": [
+            10,
+            10
+          ],
+          "rear_arb": [
+            3,
+            18
+          ],
+          "front_height": [
+            21,
+            23
+          ],
+          "rear_height": [
+            43,
+            49
+          ],
+          "brake_bias": [
+            55,
+            58
+          ],
+          "brake_pressure": [
+            98,
+            100
+          ],
+          "pressure_fl": [
+            23.7,
+            29.3
+          ],
+          "pressure_fr": [
+            23.7,
+            29.3
+          ],
+          "pressure_rl": [
+            22,
+            26.5
+          ],
+          "pressure_rr": [
+            22.4,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/azerbaijan/f4fef21e-e7da-4560-b888-cbdfe493fe72/",
+          "https://www.f1laps.com/f1-26/setups/azerbaijan/9df3f81a-2ba7-477b-a231-66298a3153bc/",
+          "https://www.f1laps.com/f1-26/setups/azerbaijan/b628fc33-3e0b-4c22-b128-490bb0bd3fe1/"
+        ]
+      },
+      "Time Trial": {
+        "count": 2,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 2,
+          "rear_wing": 0,
+          "on_diff": 100,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 1,
+          "front_arb": 1,
+          "rear_arb": 2,
+          "front_height": 20,
+          "rear_height": 40,
+          "brake_bias": 54,
+          "brake_pressure": 96,
+          "pressure_fl": 29.5,
+          "pressure_fr": 29.5,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            2,
+            50
+          ],
+          "rear_wing": [
+            0,
+            14
+          ],
+          "on_diff": [
+            100,
+            100
+          ],
+          "off_diff": [
+            30,
+            60
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0
+          ],
+          "rear_toe": [
+            0.1,
+            0.1
+          ],
+          "front_suspension": [
+            41,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            1,
+            1
+          ],
+          "rear_arb": [
+            2,
+            3
+          ],
+          "front_height": [
+            20,
+            24
+          ],
+          "rear_height": [
+            40,
+            41
+          ],
+          "brake_bias": [
+            54,
+            57
+          ],
+          "brake_pressure": [
+            96,
+            100
+          ],
+          "pressure_fl": [
+            29.5,
+            29.5
+          ],
+          "pressure_fr": [
+            29.5,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            25
+          ],
+          "pressure_rr": [
+            20.5,
+            25
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/azerbaijan/c2b8eab1-61bc-428c-ae7a-12da41aa43f2/",
+          "https://www.f1laps.com/f1-26/setups/azerbaijan/ccedf4e2-2ee8-4b60-90e9-0864e2ca6dec/"
+        ]
+      }
+    },
+    "26": {
+      "track": "Netherlands",
+      "Race": {
+        "count": 4,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 46,
+          "rear_wing": 40,
+          "on_diff": 60,
+          "off_diff": 25,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.01,
+          "rear_toe": 0.12,
+          "front_suspension": 30,
+          "rear_suspension": 13,
+          "front_arb": 6,
+          "rear_arb": 8,
+          "front_height": 23,
+          "rear_height": 49,
+          "brake_bias": 55,
+          "brake_pressure": 98,
+          "pressure_fl": 23.4,
+          "pressure_fr": 23.4,
+          "pressure_rl": 21,
+          "pressure_rr": 21
+        },
+        "ranges": {
+          "front_wing": [
+            38,
+            50
+          ],
+          "rear_wing": [
+            38,
+            43
+          ],
+          "on_diff": [
+            55,
+            100
+          ],
+          "off_diff": [
+            25,
+            70
+          ],
+          "front_camber": [
+            -3.5,
+            -3.2
+          ],
+          "rear_camber": [
+            -2,
+            -1.3
+          ],
+          "front_toe": [
+            0,
+            0.2
+          ],
+          "rear_toe": [
+            0.1,
+            0.2
+          ],
+          "front_suspension": [
+            1,
+            39
+          ],
+          "rear_suspension": [
+            1,
+            26
+          ],
+          "front_arb": [
+            4,
+            15
+          ],
+          "rear_arb": [
+            2,
+            19
+          ],
+          "front_height": [
+            21,
+            25
+          ],
+          "rear_height": [
+            40,
+            53
+          ],
+          "brake_bias": [
+            50,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            23,
+            25.1
+          ],
+          "pressure_fr": [
+            23,
+            24.2
+          ],
+          "pressure_rl": [
+            20.9,
+            23.3
+          ],
+          "pressure_rr": [
+            20.9,
+            22.1
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/netherlands/bd259d84-8675-42fe-83a0-f4098af334c2/",
+          "https://www.f1laps.com/f1-26/setups/netherlands/9f36f481-c250-4f88-9400-fcb2b22c12d6/",
+          "https://www.f1laps.com/f1-26/setups/netherlands/480335fd-346b-4acc-9ff3-b8a2d74cccfb/",
+          "https://www.f1laps.com/f1-26/setups/netherlands/68cd290d-680c-4a78-90a5-d574b531a682/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 48,
+          "rear_wing": 40,
+          "on_diff": 90,
+          "off_diff": 30,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 39,
+          "rear_suspension": 20,
+          "front_arb": 9,
+          "rear_arb": 17,
+          "front_height": 21,
+          "rear_height": 45,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 26,
+          "pressure_fr": 26,
+          "pressure_rl": 20.9,
+          "pressure_rr": 20.9
+        },
+        "ranges": {
+          "front_wing": [
+            23,
+            50
+          ],
+          "rear_wing": [
+            16,
+            50
+          ],
+          "on_diff": [
+            45,
+            100
+          ],
+          "off_diff": [
+            20,
+            45
+          ],
+          "front_camber": [
+            -3.5,
+            -3.2
+          ],
+          "rear_camber": [
+            -2,
+            -1.7
+          ],
+          "front_toe": [
+            0,
+            0
+          ],
+          "rear_toe": [
+            0.1,
+            0.1
+          ],
+          "front_suspension": [
+            24,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            5,
+            15
+          ],
+          "rear_arb": [
+            5,
+            21
+          ],
+          "front_height": [
+            20,
+            22
+          ],
+          "rear_height": [
+            40,
+            51
+          ],
+          "brake_bias": [
+            54,
+            57
+          ],
+          "brake_pressure": [
+            100,
+            100
+          ],
+          "pressure_fl": [
+            24,
+            29.5
+          ],
+          "pressure_fr": [
+            24,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            21.5
+          ],
+          "pressure_rr": [
+            20.5,
+            21.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/netherlands/92a25416-159e-4e9d-b4c4-6bd457b5eb05/",
+          "https://www.f1laps.com/f1-26/setups/netherlands/29c9f4e2-9945-48ed-ac81-1328cda810eb/",
+          "https://www.f1laps.com/f1-26/setups/netherlands/d1d22fe4-c5d5-4cd8-aaa3-fd8d93b0a42b/",
+          "https://www.f1laps.com/f1-26/setups/netherlands/5eda350a-4e71-4d6e-8e4e-84843c9c11e3/",
+          "https://www.f1laps.com/f1-26/setups/netherlands/3313bd1a-200b-4207-a37a-612f069ed371/"
+        ]
+      }
+    },
+    "27": {
+      "track": "Imola",
+      "Race": {
+        "count": 3,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 27,
+          "rear_wing": 24,
+          "on_diff": 80,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.02,
+          "rear_toe": 0.12,
+          "front_suspension": 41,
+          "rear_suspension": 3,
+          "front_arb": 6,
+          "rear_arb": 17,
+          "front_height": 23,
+          "rear_height": 48,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 23.3,
+          "pressure_fr": 23.3,
+          "pressure_rl": 21.9,
+          "pressure_rr": 21.9
+        },
+        "ranges": {
+          "front_wing": [
+            23,
+            47
+          ],
+          "rear_wing": [
+            0,
+            49
+          ],
+          "on_diff": [
+            40,
+            100
+          ],
+          "off_diff": [
+            30,
+            60
+          ],
+          "front_camber": [
+            -3.5,
+            -2.9
+          ],
+          "rear_camber": [
+            -2,
+            -1.2
+          ],
+          "front_toe": [
+            0,
+            0.12
+          ],
+          "rear_toe": [
+            0.1,
+            0.25
+          ],
+          "front_suspension": [
+            6,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            4
+          ],
+          "front_arb": [
+            1,
+            11
+          ],
+          "rear_arb": [
+            3,
+            17
+          ],
+          "front_height": [
+            20,
+            23
+          ],
+          "rear_height": [
+            40,
+            49
+          ],
+          "brake_bias": [
+            52,
+            58
+          ],
+          "brake_pressure": [
+            96,
+            100
+          ],
+          "pressure_fl": [
+            22.5,
+            29.5
+          ],
+          "pressure_fr": [
+            22.5,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/imola/6e64ebd5-941c-4de3-ac85-52bddcab4b8f/",
+          "https://www.f1laps.com/f1-26/setups/imola/4f1ee6fa-3552-4153-8159-901e4e5ce6e5/",
+          "https://www.f1laps.com/f1-26/setups/imola/c78aaeec-820c-4312-b99e-2a434d993e2e/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 40,
+          "rear_wing": 30,
+          "on_diff": 100,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 39,
+          "rear_suspension": 16,
+          "front_arb": 6,
+          "rear_arb": 8,
+          "front_height": 24,
+          "rear_height": 47,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 29,
+          "pressure_fr": 29,
+          "pressure_rl": 24,
+          "pressure_rr": 24
+        },
+        "ranges": {
+          "front_wing": [
+            25,
+            50
+          ],
+          "rear_wing": [
+            25,
+            30
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            10,
+            60
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            6,
+            23
+          ],
+          "front_arb": [
+            4,
+            15
+          ],
+          "rear_arb": [
+            4,
+            17
+          ],
+          "front_height": [
+            23,
+            25
+          ],
+          "rear_height": [
+            46,
+            52
+          ],
+          "brake_bias": [
+            56,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29
+          ],
+          "pressure_fr": [
+            24.2,
+            29
+          ],
+          "pressure_rl": [
+            21.3,
+            26.5
+          ],
+          "pressure_rr": [
+            21.3,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/imola/b923789b-85d7-4f48-90cd-6022ea8e5e5f/",
+          "https://www.f1laps.com/f1-26/setups/imola/86b45579-491c-475a-adcf-9c36ccd5732c/",
+          "https://www.f1laps.com/f1-26/setups/imola/a6688a71-d562-4478-9d80-797663d6d4d6/"
+        ]
+      }
+    },
+    "29": {
+      "track": "Saudi Arabia",
+      "Race": {
+        "count": 3,
+        "wheel_count": 3,
+        "values": {
+          "front_wing": 16,
+          "rear_wing": 9,
+          "on_diff": 100,
+          "off_diff": 45,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 8,
+          "front_arb": 14,
+          "rear_arb": 8,
+          "front_height": 22,
+          "rear_height": 46,
+          "brake_bias": 55,
+          "brake_pressure": 100,
+          "pressure_fl": 27,
+          "pressure_fr": 27,
+          "pressure_rl": 21.5,
+          "pressure_rr": 21.5
+        },
+        "ranges": {
+          "front_wing": [
+            9,
+            31
+          ],
+          "rear_wing": [
+            7,
+            12
+          ],
+          "on_diff": [
+            90,
+            100
+          ],
+          "off_diff": [
+            30,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            19
+          ],
+          "front_arb": [
+            3,
+            15
+          ],
+          "rear_arb": [
+            8,
+            10
+          ],
+          "front_height": [
+            20,
+            23
+          ],
+          "rear_height": [
+            45,
+            49
+          ],
+          "brake_bias": [
+            53,
+            56
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.3,
+            29.5
+          ],
+          "pressure_fr": [
+            24.3,
+            29.5
+          ],
+          "pressure_rl": [
+            21.5,
+            26.5
+          ],
+          "pressure_rr": [
+            21.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/saudi_arabia/32cd64bd-4098-4f0f-b43e-51276a46047d/",
+          "https://www.f1laps.com/f1-26/setups/saudi_arabia/5fcaff4d-0135-416f-ab92-e8e058173541/",
+          "https://www.f1laps.com/f1-26/setups/saudi_arabia/030aebb4-a5b9-4457-b3a9-f672ddc5800f/"
+        ]
+      },
+      "Time Trial": {
+        "count": 4,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 25,
+          "rear_wing": 0,
+          "on_diff": 100,
+          "off_diff": 25,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 37,
+          "rear_suspension": 5,
+          "front_arb": 1,
+          "rear_arb": 1,
+          "front_height": 22,
+          "rear_height": 45,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 24.3,
+          "pressure_fr": 24.3,
+          "pressure_rl": 21.5,
+          "pressure_rr": 21.5
+        },
+        "ranges": {
+          "front_wing": [
+            16,
+            50
+          ],
+          "rear_wing": [
+            0,
+            12
+          ],
+          "on_diff": [
+            100,
+            100
+          ],
+          "off_diff": [
+            25,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            36,
+            41
+          ],
+          "rear_suspension": [
+            5,
+            19
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            1,
+            13
+          ],
+          "front_height": [
+            22,
+            25
+          ],
+          "rear_height": [
+            45,
+            49
+          ],
+          "brake_bias": [
+            55,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.3,
+            29.5
+          ],
+          "pressure_fr": [
+            24.3,
+            29.5
+          ],
+          "pressure_rl": [
+            21.5,
+            22.3
+          ],
+          "pressure_rr": [
+            21.5,
+            22.3
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/saudi_arabia/c6b8a958-06bb-4e3f-bd8f-35c6a3b722ec/",
+          "https://www.f1laps.com/f1-26/setups/saudi_arabia/cabe85ef-2294-4776-8c59-7d555148f964/",
+          "https://www.f1laps.com/f1-26/setups/saudi_arabia/77de5229-96cd-455a-8a87-92b5ac440711/",
+          "https://www.f1laps.com/f1-26/setups/saudi_arabia/9358b132-c90a-438d-9c9b-9c877ec5fdaf/"
+        ]
+      }
+    },
+    "30": {
+      "track": "Miami",
+      "Race": {
+        "count": 6,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 12,
+          "rear_wing": 12,
+          "on_diff": 80,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 40,
+          "rear_suspension": 4,
+          "front_arb": 1,
+          "rear_arb": 12,
+          "front_height": 25,
+          "rear_height": 50,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 26,
+          "pressure_fr": 26,
+          "pressure_rl": 21.5,
+          "pressure_rr": 21.5
+        },
+        "ranges": {
+          "front_wing": [
+            9,
+            50
+          ],
+          "rear_wing": [
+            9,
+            24
+          ],
+          "on_diff": [
+            45,
+            100
+          ],
+          "off_diff": [
+            40,
+            70
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            17
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            8,
+            16
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            46,
+            51
+          ],
+          "brake_bias": [
+            55,
+            58
+          ],
+          "brake_pressure": [
+            96,
+            100
+          ],
+          "pressure_fl": [
+            24.3,
+            29.5
+          ],
+          "pressure_fr": [
+            24.3,
+            29.5
+          ],
+          "pressure_rl": [
+            21,
+            26.5
+          ],
+          "pressure_rr": [
+            21,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/miami/cfd9fe47-a31c-48fd-a6dd-7c9bb95c58e2/",
+          "https://www.f1laps.com/f1-26/setups/miami/b6f957de-b11b-4655-84c0-b9e39b73f1cd/",
+          "https://www.f1laps.com/f1-26/setups/miami/1ebb76fe-1224-471d-b445-bc64cbbcc61e/",
+          "https://www.f1laps.com/f1-26/setups/miami/0491eccb-feb3-4fd1-8d51-d04977d2967a/",
+          "https://www.f1laps.com/f1-26/setups/miami/2ecd6574-0aa3-4f42-8fee-8934d82a91b0/",
+          "https://www.f1laps.com/f1-26/setups/miami/5240de4e-5a68-41c7-86e1-3643f76c79ac/"
+        ]
+      },
+      "Time Trial": {
+        "count": 5,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 25,
+          "rear_wing": 20,
+          "on_diff": 100,
+          "off_diff": 25,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.01,
+          "rear_toe": 0.1,
+          "front_suspension": 30,
+          "rear_suspension": 1,
+          "front_arb": 1,
+          "rear_arb": 15,
+          "front_height": 22,
+          "rear_height": 47,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 26,
+          "pressure_fr": 26,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            14,
+            50
+          ],
+          "rear_wing": [
+            4,
+            24
+          ],
+          "on_diff": [
+            50,
+            100
+          ],
+          "off_diff": [
+            20,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -2.5
+          ],
+          "rear_camber": [
+            -2,
+            -1
+          ],
+          "front_toe": [
+            0,
+            0.01
+          ],
+          "rear_toe": [
+            0.1,
+            0.12
+          ],
+          "front_suspension": [
+            23,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            5
+          ],
+          "front_arb": [
+            1,
+            10
+          ],
+          "rear_arb": [
+            2,
+            17
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            40,
+            50
+          ],
+          "brake_bias": [
+            54,
+            57
+          ],
+          "brake_pressure": [
+            99,
+            100
+          ],
+          "pressure_fl": [
+            23,
+            29.5
+          ],
+          "pressure_fr": [
+            23,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            22.7
+          ],
+          "pressure_rr": [
+            20.5,
+            22.7
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/miami/32d58160-dba5-4252-88b8-40395999dc50/",
+          "https://www.f1laps.com/f1-26/setups/miami/98f57f3a-8a13-4fdc-abed-c247578cd97d/",
+          "https://www.f1laps.com/f1-26/setups/miami/330544e5-41af-428a-991b-db8d015bde8d/",
+          "https://www.f1laps.com/f1-26/setups/miami/07101210-511f-4f81-90f4-cb063a729f92/",
+          "https://www.f1laps.com/f1-26/setups/miami/5c28c253-697c-4aca-8122-5257693c1adb/"
+        ]
+      }
+    },
+    "31": {
+      "track": "Las Vegas",
+      "Race": {
+        "count": 5,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 15,
+          "rear_wing": 1,
+          "on_diff": 100,
+          "off_diff": 40,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 8,
+          "front_arb": 7,
+          "rear_arb": 2,
+          "front_height": 23,
+          "rear_height": 47,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 24.8,
+          "pressure_fr": 25,
+          "pressure_rl": 22,
+          "pressure_rr": 22.5
+        },
+        "ranges": {
+          "front_wing": [
+            2,
+            35
+          ],
+          "rear_wing": [
+            0,
+            10
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            20,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            25,
+            41
+          ],
+          "rear_suspension": [
+            3,
+            41
+          ],
+          "front_arb": [
+            1,
+            12
+          ],
+          "rear_arb": [
+            1,
+            15
+          ],
+          "front_height": [
+            22,
+            24
+          ],
+          "rear_height": [
+            45,
+            49
+          ],
+          "brake_bias": [
+            56,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            23.5,
+            26
+          ],
+          "pressure_fr": [
+            24.5,
+            26
+          ],
+          "pressure_rl": [
+            20.5,
+            24
+          ],
+          "pressure_rr": [
+            20.5,
+            24
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/las_vegas/71c36d97-bbb5-46b7-9481-abc73994b3d8/",
+          "https://www.f1laps.com/f1-26/setups/las_vegas/e53264e8-41b1-40c9-b4f2-c3da0e377afb/",
+          "https://www.f1laps.com/f1-26/setups/las_vegas/a1744f22-0b0f-4019-abb2-987cd3d54349/",
+          "https://www.f1laps.com/f1-26/setups/las_vegas/9ac3917f-651b-449f-b80c-5d22150d9aa7/",
+          "https://www.f1laps.com/f1-26/setups/las_vegas/c1f43f2e-a983-44c0-b903-6eddc6a162b6/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 15,
+          "rear_wing": 0,
+          "on_diff": 100,
+          "off_diff": 50,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 17,
+          "front_arb": 7,
+          "rear_arb": 1,
+          "front_height": 24,
+          "rear_height": 46,
+          "brake_bias": 57,
+          "brake_pressure": 97,
+          "pressure_fl": 25,
+          "pressure_fr": 25,
+          "pressure_rl": 21.5,
+          "pressure_rr": 21.5
+        },
+        "ranges": {
+          "front_wing": [
+            12,
+            35
+          ],
+          "rear_wing": [
+            0,
+            12
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            20,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            8,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            1,
+            8
+          ],
+          "front_height": [
+            23,
+            24
+          ],
+          "rear_height": [
+            45,
+            51
+          ],
+          "brake_bias": [
+            56,
+            57
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.3,
+            25.5
+          ],
+          "pressure_fr": [
+            24.3,
+            25.5
+          ],
+          "pressure_rl": [
+            20.5,
+            22.5
+          ],
+          "pressure_rr": [
+            20.5,
+            22.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/las_vegas/a3f5cffe-73bf-4091-ac53-37be9a28c687/",
+          "https://www.f1laps.com/f1-26/setups/las_vegas/1b37a45f-bda6-4e9a-a53e-dfbdb6c32b5d/",
+          "https://www.f1laps.com/f1-26/setups/las_vegas/1e63778d-c083-4fba-b029-eacfb743bc1f/"
+        ]
+      }
+    },
+    "32": {
+      "track": "Qatar",
+      "Race": {
+        "count": 4,
+        "wheel_count": 4,
+        "values": {
+          "front_wing": 40,
+          "rear_wing": 25,
+          "on_diff": 90,
+          "off_diff": 35,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 39,
+          "rear_suspension": 3,
+          "front_arb": 2,
+          "rear_arb": 14,
+          "front_height": 22,
+          "rear_height": 49,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 24.2,
+          "pressure_fr": 24.2,
+          "pressure_rl": 21.3,
+          "pressure_rr": 21.3
+        },
+        "ranges": {
+          "front_wing": [
+            25,
+            50
+          ],
+          "rear_wing": [
+            20,
+            37
+          ],
+          "on_diff": [
+            60,
+            100
+          ],
+          "off_diff": [
+            25,
+            90
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            35
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            8,
+            21
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            43,
+            55
+          ],
+          "brake_bias": [
+            55,
+            59
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            23.3,
+            28.5
+          ],
+          "pressure_fr": [
+            23.3,
+            28.5
+          ],
+          "pressure_rl": [
+            20.5,
+            21.8
+          ],
+          "pressure_rr": [
+            20.5,
+            21.8
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/qatar/0fc2963d-fb6f-4bba-849a-900f7d83c42a/",
+          "https://www.f1laps.com/f1-26/setups/qatar/2df57387-70ec-4623-8fd4-5ea44ec68101/",
+          "https://www.f1laps.com/f1-26/setups/qatar/adc87389-ee63-4f74-a6d9-4d629d576841/",
+          "https://www.f1laps.com/f1-26/setups/qatar/de7dad03-a529-49a7-905e-ab8e286a4a27/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 50,
+          "rear_wing": 36,
+          "on_diff": 100,
+          "off_diff": 55,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 41,
+          "rear_suspension": 19,
+          "front_arb": 4,
+          "rear_arb": 10,
+          "front_height": 21,
+          "rear_height": 51,
+          "brake_bias": 57,
+          "brake_pressure": 100,
+          "pressure_fl": 26,
+          "pressure_fr": 26,
+          "pressure_rl": 20.9,
+          "pressure_rr": 20.9
+        },
+        "ranges": {
+          "front_wing": [
+            36,
+            50
+          ],
+          "rear_wing": [
+            35,
+            44
+          ],
+          "on_diff": [
+            35,
+            100
+          ],
+          "off_diff": [
+            25,
+            100
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.08
+          ],
+          "rear_toe": [
+            0.1,
+            0.18
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            9,
+            21
+          ],
+          "front_height": [
+            20,
+            25
+          ],
+          "rear_height": [
+            40,
+            55
+          ],
+          "brake_bias": [
+            55,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            26.5
+          ],
+          "pressure_rr": [
+            20.5,
+            26.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/qatar/8aec6212-5aa3-400c-b434-425256cb3726/",
+          "https://www.f1laps.com/f1-26/setups/qatar/6a7f17c8-5204-4bed-bc5a-00fc5d3ccd87/",
+          "https://www.f1laps.com/f1-26/setups/qatar/c7c96e2a-a31b-43ca-9e15-b0ab4321dfa4/"
+        ]
+      }
+    },
+    "42": {
+      "track": "Madrid",
+      "Race": {
+        "count": 7,
+        "wheel_count": 2,
+        "values": {
+          "front_wing": 48,
+          "rear_wing": 38,
+          "on_diff": 80,
+          "off_diff": 35,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0,
+          "rear_toe": 0.1,
+          "front_suspension": 38,
+          "rear_suspension": 9,
+          "front_arb": 9,
+          "rear_arb": 6,
+          "front_height": 22,
+          "rear_height": 49,
+          "brake_bias": 57,
+          "brake_pressure": 99,
+          "pressure_fl": 24.1,
+          "pressure_fr": 24.1,
+          "pressure_rl": 20.5,
+          "pressure_rr": 20.5
+        },
+        "ranges": {
+          "front_wing": [
+            28,
+            50
+          ],
+          "rear_wing": [
+            25,
+            50
+          ],
+          "on_diff": [
+            30,
+            100
+          ],
+          "off_diff": [
+            10,
+            55
+          ],
+          "front_camber": [
+            -3.5,
+            -3.5
+          ],
+          "rear_camber": [
+            -2,
+            -2
+          ],
+          "front_toe": [
+            0,
+            0.03
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            31,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            41
+          ],
+          "front_arb": [
+            1,
+            13
+          ],
+          "rear_arb": [
+            1,
+            17
+          ],
+          "front_height": [
+            21,
+            28
+          ],
+          "rear_height": [
+            43,
+            56
+          ],
+          "brake_bias": [
+            52,
+            58
+          ],
+          "brake_pressure": [
+            97,
+            100
+          ],
+          "pressure_fl": [
+            22.7,
+            29.5
+          ],
+          "pressure_fr": [
+            22.7,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            22.5
+          ],
+          "pressure_rr": [
+            20.5,
+            22.5
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/madrid/55caf407-79a1-4c76-a056-49d6b32a824a/",
+          "https://www.f1laps.com/f1-26/setups/madrid/17a7083c-7057-4d55-8a46-00445fb73916/",
+          "https://www.f1laps.com/f1-26/setups/madrid/6430132b-3056-4a6d-a044-3c63de901a0f/",
+          "https://www.f1laps.com/f1-26/setups/madrid/f7a0bd0e-5545-4dd3-bfdc-7deca27805da/",
+          "https://www.f1laps.com/f1-26/setups/madrid/9eacd4f0-7f70-4e87-ba09-0cdad4007f72/",
+          "https://www.f1laps.com/f1-26/setups/madrid/82afe3b4-fbb9-435f-935b-f9241565fccf/",
+          "https://www.f1laps.com/f1-26/setups/madrid/9cad77ce-c286-4c04-b5d5-61116307a8bc/"
+        ]
+      },
+      "Time Trial": {
+        "count": 3,
+        "wheel_count": 1,
+        "values": {
+          "front_wing": 39,
+          "rear_wing": 31,
+          "on_diff": 100,
+          "off_diff": 25,
+          "front_camber": -3.5,
+          "rear_camber": -2,
+          "front_toe": 0.01,
+          "rear_toe": 0.12,
+          "front_suspension": 37,
+          "rear_suspension": 4,
+          "front_arb": 5,
+          "rear_arb": 12,
+          "front_height": 23,
+          "rear_height": 52,
+          "brake_bias": 56,
+          "brake_pressure": 100,
+          "pressure_fl": 28.3,
+          "pressure_fr": 28.3,
+          "pressure_rl": 21.4,
+          "pressure_rr": 21.4
+        },
+        "ranges": {
+          "front_wing": [
+            27,
+            50
+          ],
+          "rear_wing": [
+            23,
+            35
+          ],
+          "on_diff": [
+            75,
+            100
+          ],
+          "off_diff": [
+            25,
+            35
+          ],
+          "front_camber": [
+            -3.5,
+            -3.4
+          ],
+          "rear_camber": [
+            -2,
+            -1.9
+          ],
+          "front_toe": [
+            0,
+            0.04
+          ],
+          "rear_toe": [
+            0.1,
+            0.15
+          ],
+          "front_suspension": [
+            37,
+            41
+          ],
+          "rear_suspension": [
+            1,
+            16
+          ],
+          "front_arb": [
+            1,
+            15
+          ],
+          "rear_arb": [
+            8,
+            12
+          ],
+          "front_height": [
+            22,
+            25
+          ],
+          "rear_height": [
+            51,
+            52
+          ],
+          "brake_bias": [
+            56,
+            57
+          ],
+          "brake_pressure": [
+            99,
+            100
+          ],
+          "pressure_fl": [
+            24.2,
+            29.5
+          ],
+          "pressure_fr": [
+            24.2,
+            29.5
+          ],
+          "pressure_rl": [
+            20.5,
+            21.9
+          ],
+          "pressure_rr": [
+            20.5,
+            21.9
+          ]
+        },
+        "sources": [
+          "https://www.f1laps.com/f1-26/setups/madrid/acfe9385-f74e-4b12-9878-fdb99d82e1a8/",
+          "https://www.f1laps.com/f1-26/setups/madrid/deb22e15-e876-4379-8016-b332b716b544/",
+          "https://www.f1laps.com/f1-26/setups/madrid/71ef0f28-3232-4b3c-9345-eccd27db666c/"
+        ]
+      }
+    }
+  }
+}

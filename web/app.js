@@ -12,6 +12,7 @@ function syncGameUI(){
  const f1=mode==='F1 25',gt=mode==='GT7',f126=f1&&status?.state?.packet_format===2026&&status?.state?.regulations_2026===true;
  document.querySelectorAll('[data-game]').forEach(el=>el.classList.toggle('hidden',!({f1,gt,f126}[el.dataset.game])));
  document.body.dataset.game=gt?'gt':f1?'f1':'demo';
+ renderSetupGuides();
  txt('engFuelHeading','FUEL');txt('bestBenchmark',gt?'Fastest recorded':'Fastest valid');
  if(currentPage==='energy'&&!f1)page('live');
 }
@@ -33,7 +34,11 @@ function chart(id,series,{min=0,max=100,suffix='',axis='Distance %',cursor=null,
 }
 function drawMap(trace,st){const cv=canvas('map');if(!cv)return;const[c,w,h]=cv;const points=trace.filter(x=>Number.isFinite(x.x)&&Number.isFinite(x.z));if(points.length<3){c.fillStyle=C.muted;c.font='13px sans-serif';c.textAlign='center';c.fillText('Drive to build track trace',w/2,h/2);return;}
  let xs=points.map(x=>x.x),zs=points.map(x=>x.z),minX=Math.min(...xs),maxX=Math.max(...xs),minZ=Math.min(...zs),maxZ=Math.max(...zs),scale=Math.min((w-32)/Math.max(1,maxX-minX),(h-32)/Math.max(1,maxZ-minZ));let X=x=>w/2+(x-(minX+maxX)/2)*scale,Y=z=>h/2+(z-(minZ+maxZ)/2)*scale;c.lineJoin='round';c.lineCap='round';c.beginPath();points.forEach((p,i)=>i?c.lineTo(X(p.x),Y(p.z)):c.moveTo(X(p.x),Y(p.z)));c.strokeStyle='#263957';c.lineWidth=12;c.stroke();c.strokeStyle='#7590b9';c.lineWidth=2;c.stroke();let last=points[points.length-1];c.beginPath();c.arc(X(last.x),Y(last.z),6,0,Math.PI*2);c.fillStyle=C.lime;c.fill();c.strokeStyle='#182b46';c.lineWidth=2;c.stroke();}
+let lastAdvisorSession=null;
 function live(d){const changed=mode!==d.mode;status=d;mode=d.mode;syncGameUI();
+ const session=mode==='F1 25'&&d.connected?d.state.session_type:null;
+ if(session!==lastAdvisorSession){lastAdvisorSession=session;const goal=session===18?'Time Trial':[15,16,17].includes(session)?'Race':[5,6,7,8,9,10,11,12,13,14].includes(session)?'Qualifying':null;
+ if(goal){$('advisorGoal').value=goal;if(currentPage==='advisor')fetchAdvisor();}}
  if(changed){resetAeroObservations();engineerData=null;clearComparison();rows=[];if(currentPage==='analysis'||currentPage==='laps')loadLaps(currentPage==='analysis');if(currentPage==='advisor')fetchAdvisor();}
  const s=d.state, isDemo=mode==='Demo',ok=d.connected;observeAero(d);
  txt('source',isDemo?'DEMO SESSION · SIMULATED':(s.packet_format===2026?'F1 2026 UDP':mode.toUpperCase())+' · LIVE TELEMETRY');txt('track',s.track);txt('sessionContext',[s.team,s.weather,s.track_temp!=null?'Track '+s.track_temp+'°C':null].filter(Boolean).join('  ·  '));txt('lap',s.lap>0?String(s.lap).padStart(2,'0'):'—');txt('recording',isDemo?'DEMO':d.recording?'● REC':ok?'CONNECTED':'WAITING');txt('connection',isDemo?'Demo mode':ok?'Live connected':'Waiting for game');$('dot').classList.toggle('on',ok);txt('footerStatus',isDemo?'Demo data · No game connected':d.error|| (ok?'Receiving telemetry · Local network':'Waiting for telemetry · Check Setup'));txt('macip',d.ip);
@@ -56,7 +61,7 @@ function compatibleBenchmark(a,b){
 }
 function benchmarkCandidates(a){return rows.filter(r=>sameLapGroup(a,r)).sort((x,y)=>Number(compatibleBenchmark(a,y))-Number(compatibleBenchmark(a,x))||Number(y.valid)-Number(x.valid)||x.time-y.time);}
 function clearComparison(message=''){
- compareToken++;comparison=null;benchmarkPair=null;$('analysisResults').classList.add('hidden');txt('analysisError',message);
+ compareToken++;comparison=null;benchmarkPair=null;$('analysisResults').classList.add('hidden');txt('analysisError',message);txt('analysisSetupAdvice','Compare two laps for sector-specific setup checks. Use the starting points below if you recognize a handling symptom.');
 }
 function fillReference(preferred){
  const a=rows.find(r=>r.id===$('selected').value),choices=benchmarkCandidates(a);
@@ -142,9 +147,47 @@ function renderAnalysis(d){if(!benchmarkPair)return;$('analysisResults').classLi
  if(!compatibleBenchmark(selected,reference)||selected.race?.pit_or_caution||selected.setup_changed)warnings.push('Conditions differ or the lap is not clean; use this comparison with caution.');
  if(mode==='GT7')warnings.push('GT7 lap validity is not verified by telemetry.');
  txt('analysisError',warnings.join(' '));txt('delta',(d.delta>=0?'+':'')+d.delta.toFixed(3)+'s');$('delta').style.color=d.delta>0?C.red:C.lime;txt('deltaNote',d.delta>0?'Slower than the benchmark':'As fast as or faster than the benchmark');let sorted=[...d.segments].sort((a,b)=>b.loss-a.loss);let top=sorted[0];txt('opportunity',top.loss>0?top.start+'–'+top.end+'%':'No net segment loss');txt('opportunityNote',top.loss>0?'Estimated '+top.loss.toFixed(3)+'s lost here':'Review individual differences below');
- renderBenchmark(d);renderTracePlots(d);
+ renderBenchmark(d);renderTracePlots(d);renderAnalysisSetup(d,selected,reference);
  const coach=$('coaching');coach.replaceChildren();let observations=sorted.filter(x=>x.loss>.015).slice(0,3);if(!observations.length){coach.textContent='No clear positive time loss; compare further laps under matching conditions.';}for(const s of observations){const p=document.createElement('p'),b=document.createElement('strong');b.textContent=s.start+'–'+s.end+'% · +'+s.loss.toFixed(3)+'s';p.append(b,document.createElement('br'));let words='';if(s.speed<-2)words+='Average speed is '+Math.abs(s.speed).toFixed(1)+' km/h lower. ';if(s.brake>4)words+='More average braking; review brake release against the reference. ';if(s.throttle<-4)words+='Lower average throttle; inspect corner exit and traction. ';if(!words)words='Inspect the speed and pedal traces here for timing differences. ';p.append(words+'Test one change at a time.');coach.append(p);}
  let loss=$('losses');loss.replaceChildren();let max=Math.max(.01,...d.segments.map(x=>Math.abs(x.loss)));for(const s of d.segments){let row=document.createElement('div');row.className='lossrow';let a=document.createElement('span');a.textContent=s.start+'–'+s.end+'%';let bar=document.createElement('div');bar.className='lossbar';let i=document.createElement('i');i.style.width=Math.abs(s.loss)/max*100+'%';i.style.background=s.loss>0?C.red:C.lime;bar.append(i);let b=document.createElement('span');b.textContent=(s.loss>=0?'+':'')+s.loss.toFixed(3)+'s';row.append(a,bar,b);loss.append(row);}}
+// These are hypotheses triggered by driver-reported symptoms, not diagnosed from pedals alone.
+let setupGuideMode=null;
+function renderSetupGuides(){
+ if(setupGuideMode===mode)return;setupGuideMode=mode;
+ const f1=mode==='F1 25'||mode==='Demo';
+ const guide=[
+ ['Understeer','Car pushes wide',f1?'Front wing +1 (fast corners); alternatively softer front anti-roll bar.':'Try more front grip or a softer front anti-roll bar, if adjustable.','Look for better mid-corner speed without making the rear unstable.'],
+ ['Oversteer','Rear steps out',f1?'Rear wing +1–2 (fast corners); alternatively softer rear anti-roll bar.':'Try more rear grip or a softer rear anti-roll bar, if adjustable.','Check both entry rotation and exit stability.'],
+ ['Wheelspin','Rear loses traction on exit',f1?'On-throttle differential −5 percentage points.':'Try slightly less acceleration differential locking, if adjustable.','Compare throttle application and exit speed.'],
+ ['Front lockup','Front tyres lock under braking',f1?'Front brake bias −1 percentage point.':'Move brake balance one small step rearward, if adjustable.','Check for rear locking; retain the safer stable baseline.'],
+ ['Kerbs','Car bounces or bottoms out',f1?'Front suspension −1 step; if bottoming, consider ride height.':'Try slightly softer suspension or more ride height, if adjustable.','Compare the same kerb at a similar speed.'],
+ ['None','Losing speed on straights',f1?'Test a small wing reduction only if corner stability permits.':'Check gearing and aero; adjust one setting if available.','Compare straight-line speed and corner losses; check limiter and throttle first.']
+ ];
+ for(const id of ['analysisSetupGuide','advisorSetupGuide']){
+  const root=$(id);root.replaceChildren();
+  for(const [issue,title,target,reason] of guide){
+   const card=document.createElement('div');card.className='setup-guide-item';
+   const h=document.createElement('strong');h.textContent=title;
+   const b=document.createElement('b');b.textContent=target;
+   const p=document.createElement('p');p.textContent=reason;
+   const btn=document.createElement('button');btn.className='outline';btn.textContent='Explore adjustment →';btn.onclick=()=>{$('advisorIssue').value=issue;page('advisor');};
+   card.append(h,b,p,btn);root.append(card);
+  }
+ }
+}
+$('analysisToSetup').onclick=()=>page('advisor');
+function renderAnalysisSetup(d,a,b){
+ if(!d.valid||!compatibleBenchmark(a,b)||a.race?.pit_or_caution||d.setup_changed){txt('analysisSetupAdvice','Lap conditions or validity differ. Do not infer a setup change from this comparison; use the basic guide and repeat comparable laps.');return;}
+ const top=[...d.segments].sort((a,b)=>b.loss-a.loss)[0];
+ if(!top||top.loss<.08){txt('analysisSetupAdvice','No clear loss segment. Keep the baseline and repeat comparable laps before changing the car.');return;}
+ const notes=[top.start+'–'+top.end+'% of lap: '+sign(top.loss,'s',3)+' vs benchmark.'];
+ if(top.throttle<-4)notes.push('Lower average throttle: inspect corner exit. If you felt wheelspin, try the traction adjustment below; if the car pushed wide, review front grip.');
+ if(top.brake>4)notes.push('More braking: check braking and release timing first. Only test brake bias if you experienced lockups.');
+ if(top.speed<-2&&top.throttle>=-4)notes.push('Lower average speed: check whether the loss is on a straight or in a corner before testing aero or gearing.');
+ if(notes.length===1)notes.push('Inspect speed and pedal traces, then choose a handling symptom if you felt one.');
+ notes.push('The traces cannot identify the handling cause on their own.'+(mode==='GT7'?' GT7 lap validity and tuning values are not verified.':''));
+ txt('analysisSetupAdvice',notes.join(' '));
+}
 const setupGroups=[
  ['Aerodynamics',[['front_wing','Front wing'],['rear_wing','Rear wing']]],
  ['Transmission',[['on_diff','On-throttle diff','%'],['off_diff','Off-throttle diff','%'],['engine_braking','Engine braking','%']]],
@@ -158,11 +201,24 @@ const allSetup=setupGroups.flatMap(g=>g[1]);
 function setupValue(value,suffix='',digits=0){return Number.isFinite(value)?value.toFixed(digits)+suffix:'—';}
 function renderSetup(setup){const root=$('currentSetup');root.replaceChildren();if(!setup){root.textContent=mode==='GT7'?'GT7 does not expose its tuning sheet through this telemetry packet.':'Waiting for the F1 car setup packet. Enter a racing session.';return;}
  for(const [title,fields] of setupGroups){const group=document.createElement('div');group.className='setup-section';const h=document.createElement('h3');h.textContent=title;group.append(h);const pairs=document.createElement('div');pairs.className='setup-pairs';for(const [key,label,suffix,digits] of fields){const pair=document.createElement('div');pair.className='setup-value';let span=document.createElement('span'),b=document.createElement('b');span.textContent=label;b.textContent=setupValue(setup[key],suffix,digits);pair.append(span,b);pairs.append(pair);}group.append(pairs);root.append(group);}}
-let advisorBusy=false,lastAdvisor=0;
-async function fetchAdvisor(){if(advisorBusy)return;advisorBusy=true;try{const q=new URLSearchParams({goal:$('advisorGoal').value,issue:$('advisorIssue').value,track:$('gtTrack').value.trim()});const d=await api('/api/advisor?'+q);txt('advisorSource',mode==='Demo'?'DEMO · SILVERSTONE':status&&status.connected?'GAME CONNECTED':'WAITING FOR GAME');txt('advisorTeam',d.team);txt('advisorTrack',d.track);txt('advisorWeather',d.weather);txt('advisorTemp',d.track_temp!=null?'Track '+d.track_temp+'°C · Air '+d.air_temp+'°C':'');txt('advisorProfile',d.profile);txt('advisorFeature',d.feature);txt('advisorGoalText',d.goal.toUpperCase());txt('advisorNote',d.note);txt('advisorError','');$('gtTrackLabel').classList.toggle('hidden',mode!=='GT7');
- const root=$('recommendations');root.replaceChildren();for(const r of d.recommendations){let item=document.createElement('div');item.className='recommendation';let h=document.createElement('h3');h.textContent=r.name;let line=document.createElement('div');line.className='change';if(r.current!=null){let current=document.createElement('span'),arrow=document.createElement('span');current.className='current';current.textContent=r.current;arrow.className='arrow';arrow.textContent='→';line.append(current,arrow);}let target=document.createElement('span');target.className='target';target.textContent=r.target;line.append(target);let p=document.createElement('p');p.textContent=r.reason;item.append(h,line,p);root.append(item);}renderSetup(d.setup);renderAdaptive(d);
- }catch(e){txt('advisorError',e.message);}finally{advisorBusy=false;lastAdvisor=Date.now();}}
-$('advise').onclick=fetchAdvisor;$('advisorGoal').onchange=fetchAdvisor;$('advisorIssue').onchange=fetchAdvisor;
+function renderCommunity(d,setup){
+ const root=$('communityRows'), sources=$('communitySources');root.replaceChildren();sources.replaceChildren();
+ if(!d||!d.available){txt('communitySummary',d?.reason||'Community reference unavailable.');return;}
+ txt('communitySummary',d.track+' · Dry '+d.session+' · '+d.count+' distinct submissions ('+d.wheel_count+' wheel) · '+d.retrieved+(d.proxy?' · Time Trial proxy for qualifying.':'.')+' Per-setting median, not a tested combined setup. Ranges show observed values, not targets.');
+ const table=document.createElement('table');table.className='community-table';
+ const add=(parent,tag,values)=>{const tr=document.createElement('tr');for(const v of values){const cell=document.createElement(tag);cell.textContent=v;tr.append(cell);}parent.append(tr);};
+ const head=document.createElement('thead');add(head,'th',['Setting','Current','Baseline','Observed range']);table.append(head);
+ const body=document.createElement('tbody');
+ for(const [label,fields] of setupGroups){for(const [key,name,suffix,digits] of fields){if(!Number.isFinite(d.values[key]))continue;const range=d.ranges[key];add(body,'td',[name,setupValue(setup?.[key],suffix,digits),setupValue(d.values[key],suffix,digits),range?range.map(v=>setupValue(v,suffix,digits)).join(' – '):'—']);}}
+ table.append(body);root.append(table);
+ const caption=document.createElement('span');caption.textContent='Source setups: ';sources.append(caption);
+ for(const [i,url] of (d.sources||[]).entries()){if(!url.startsWith('https://www.f1laps.com/f1-26/setups/'))continue;const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=' #'+(i+1)+' ';sources.append(a);}
+}
+let advisorBusy=false,advisorQueued=false,lastAdvisor=0;
+async function fetchAdvisor(){if(advisorBusy){advisorQueued=true;return;}advisorBusy=true;txt('advisorError','');try{const q=new URLSearchParams({goal:$('advisorGoal').value,issue:$('advisorIssue').value,track:$('gtTrack').value.trim()});const d=await api('/api/advisor?'+q);txt('advisorSource',mode==='Demo'?'DEMO · SILVERSTONE':status&&status.connected?'GAME CONNECTED':'WAITING FOR GAME');txt('advisorTeam',d.team);txt('advisorTrack',d.track);txt('advisorWeather',d.weather);txt('advisorTemp',d.track_temp!=null?'Track '+d.track_temp+'°C · Air '+d.air_temp+'°C':'');txt('advisorProfile',d.profile);txt('advisorFeature',d.feature);txt('advisorGoalText',d.goal.toUpperCase());txt('advisorNote',d.note);txt('advisorError','');$('gtTrackLabel').classList.toggle('hidden',mode!=='GT7');
+ const root=$('recommendations');root.replaceChildren();for(const r of d.recommendations||[]){let item=document.createElement('div');item.className='recommendation';let h=document.createElement('h3');h.textContent=r.name;let line=document.createElement('div');line.className='change';if(r.current!=null){let current=document.createElement('span'),arrow=document.createElement('span');current.className='current';current.textContent=r.current;arrow.className='arrow';arrow.textContent='→';line.append(current,arrow);}let target=document.createElement('span');target.className='target';target.textContent=r.target;line.append(target);let p=document.createElement('p');p.textContent=r.reason;item.append(h,line,p);root.append(item);}renderSetup(d.setup);renderCommunity(d.community,d.setup);renderAdaptive(d);
+ }catch(e){txt('advisorError','Setup advisor could not refresh: '+e.message+'. Retrying automatically.');}finally{advisorBusy=false;lastAdvisor=Date.now();if(advisorQueued){advisorQueued=false;if(currentPage==='advisor')fetchAdvisor();}}}
+$('advise').onclick=fetchAdvisor;$('advisorGoal').onchange=fetchAdvisor;$('advisorIssue').onchange=fetchAdvisor;$('gtTrack').onchange=fetchAdvisor;
 setInterval(()=>{if(currentPage==='advisor'&&Date.now()-lastAdvisor>2000)fetchAdvisor();},2200);
 function renderSetupDiff(d){const root=$('setupDiff');root.replaceChildren();if(!d.setup_a||!d.setup_b){root.textContent='No complete setup snapshots for these laps. Record new F1 laps to compare car settings.';return;}if(d.setup_changed){let p=document.createElement('p');p.textContent='At least one setup changed during the lap. Results are not a controlled A/B test.';root.append(p);}let changed=0;for(const [key,label,suffix,digits] of allSetup){if(!Number.isFinite(d.setup_a[key])||!Number.isFinite(d.setup_b[key])||Math.abs(d.setup_a[key]-d.setup_b[key])<.001)continue;let row=document.createElement('div');row.className='diff-row';for(const v of [label,setupValue(d.setup_a[key],suffix,digits),setupValue(d.setup_b[key],suffix,digits)]){const b=document.createElement('b');b.textContent=v;row.append(b);}root.append(row);changed++;}if(!changed){let p=document.createElement('p');p.textContent='No recorded setup differences.';root.append(p);}}
 window.addEventListener('resize' ,()=>{if(currentPage==='analysis'&&comparison)renderAnalysis(comparison);else if(status&&currentPage==='live')live(status);});

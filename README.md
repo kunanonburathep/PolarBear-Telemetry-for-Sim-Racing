@@ -18,9 +18,11 @@ Open Connect in the dashboard.
 - Finish at least two full laps; if you connect mid-lap, the incomplete first lap is excluded. Real completed laps are saved automatically under `sessions/` as JSON. Sessions page includes CSV exports. To preserve data, back up this folder before updating.
 - Analysis compares distance-aligned speed/throttle/brake and approximate time delta, flags the highest-loss 10% distance segments, and suggests things to inspect. This is a deterministic coach, not an LLM. It does not claim a braking or racing-line change will guarantee an improvement.
 
-## Car Setup Advisor (new in v0.2)
+## Car Setup Advisor
+- **2026 Red Bull Racing community baselines:** all 24 calendar circuits plus Imola, for dry Race and Time Trial. The app recognizes the team, circuit and session automatically; the baseline table compares the current setup with a per-setting median and observed range. Qualifying uses Time Trial as a labelled proxy.
+- The snapshot (31 Dec 2026) aggregates 202 distinct sampled [F1Laps community submissions](https://www.f1laps.com/f1-26/setups/) across 50 track/session groups (2–7 samples each). Duplicates were removed; wheel samples are preferred when at least three were available, otherwise mixed controls are included. Each field uses the lower observed median; the combined setup has not been tested. Source URLs and counts are included in `setup_baselines.json`. Wet, reverse layouts, other teams and 2025 cars are not covered. Apply values manually and refine using handling feedback; ranges are descriptive, not guaranteed recommendations.
 - F1 25 automatically reads team, track, weather, temperatures and the player's actual car setup from the 2025 session, participants and car setup packets.
-- Car Setup tab: see current setup values in six groups, choose Race or Qualifying and report a handling symptom. Original track-specific downforce profiles and small adjustment suggestions are heuristic starting experiments, not validated optimum setups. Team/track is displayed automatically; the actual setup and your reported handling determine the suggested changes, not an arbitrary team coefficient.
+- Car Setup tab: see current setup values in six groups, choose Race, Qualifying or Time Trial and report a handling symptom. Original track-specific downforce profiles and small adjustment suggestions are heuristic starting experiments, not validated optimum setups. Team/track is displayed automatically; the actual setup and your reported handling determine the suggested changes, not an arbitrary team coefficient.
 - Setup remains manual in the game. Test one change per pair of comparable laps. Completed new F1 laps carry setup snapshots; Analysis shows differences between selected and reference lap. If settings changed during a lap the comparison is flagged.
 - GT7 shows its car ID and accepts a manually entered track; suggestions are qualitative because the standard packet does not include the tuning sheet.
 - To update from an earlier version, stop the old server, extract the new release to a new folder and copy the existing `sessions/` JSON files into the new folder. Older files are compatible but will not contain setup snapshots.
@@ -44,7 +46,7 @@ This is a working initial build tested on generated UDP packets, HTTP endpoints 
 ## Energy planner (v0.5)
 - Energy tab reads battery store, MGU-K power, per-lap deployed/harvested energy, 2026 harvest limit, and 2026 Active Aero / Overtake state where reported. 2026 packet format support is based on documented packet layouts and synthetic tests, not console validation.
 - Complete clean laps in the same session, track, car, formula, tyre compound and weather to produce a 20-zone map from actual measured distance and energy counters. It highlights possible acceleration/boost zones, observed net recovery and conservative management. A finish reserve estimate assumes the reference lap's remaining net energy repeats; this is not an optimizer or guarantee.
-- Race + driving coach voice mode includes selected energy prompts. It never presses any buttons for you. The demo is fictional. 2025 setup presets remain 2025-only; 2026 garage values are readable but require validation before setting recommendations.
+- Race + driving coach voice mode includes selected energy prompts. It never presses any buttons for you. The demo is fictional. F1 2026 setup advice uses small, conservative adjustments for supported formula categories; these are experiments, not validated presets.
 - Packet reference: https://github.com/MacManley/f1-26-udp (2026 specification mirror).
 
 
@@ -56,6 +58,14 @@ This is a working initial build tested on generated UDP packets, HTTP endpoints 
 - F1-specific items are hidden in GT7 mode, and GT7-specific input/advice is hidden in F1 mode. Sessions and Analysis filter to the selected source.
 - Source and last valid PS5 IPv4 address are stored locally in `settings.local.json` after applying a connection. F1 mode, UDP ports 20777/33739/33740 and web port 8765 are unchanged. The Mac's IP is discovered each run. The settings file is ignored by Git and is not included in a fresh clone. Copy `settings.example.json` if you prefer manual configuration.
 - Run the test suite with `python3 -m unittest -v test_server`. HTTP/UDP integration tests use temporary ports/settings and should be run in an environment permitting local sockets.
+
+## OBS Racing HUD
+
+Add two independent OBS Browser Sources above the capture-card source, both at 30 FPS:
+- Wheel dash: `http://127.0.0.1:8765/overlay/hud` (600 × 220). Gear, speed, RPM, tyre temperatures, fuel and lap; F1 also shows brake bias, differential setup, wear, ERS and aero/DRS when fresh.
+- Pedal trace: `http://127.0.0.1:8765/overlay/pedals` (480 × 170). Rolling 15-second throttle/brake history; place under the time delta.
+
+Play on the capture card's HDMI passthrough display rather than the OBS preview to avoid capture-preview latency. Custom web overlays appear on the stream, not in the PS5 game's own display.
 
 ## License & Credits
 

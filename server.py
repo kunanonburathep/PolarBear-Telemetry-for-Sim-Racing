@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Apex — local telemetry receiver. Python 3.9+, no external dependencies."""
-import argparse, json, math, os, socket, struct, threading, time, uuid, csv, io, tempfile
+import argparse, json, math, os, socket, struct, threading, time, uuid, csv, io, tempfile, logging
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlparse, parse_qs
@@ -118,7 +118,7 @@ def decode_f1(b):
         if not all(math.isfinite(v) for v in setup.values()): return None
         d=dict(setup=setup)
     elif typ==7 and len(b)==(1445 if new else 1239):
-        o=29+idx*(59 if new else 55); d=dict(fuel=field('f',b,o+5),fuel_capacity=field('f',b,o+9),fuel_laps=field('f',b,o+13),limiter=b[o+4],drs_allowed=bool(b[o+22]),compound=b[o+26],tyre_age=b[o+27],fia_flag=field('b',b,o+28),ers_energy=field('f',b,o+37),ers_mode=b[o+41])
+        o=29+idx*(59 if new else 55); d=dict(brake_bias=b[o+3],max_rpm=field('H',b,o+17),fuel=field('f',b,o+5),fuel_capacity=field('f',b,o+9),fuel_laps=field('f',b,o+13),limiter=b[o+4],drs_allowed=bool(b[o+22]),compound=b[o+26],tyre_age=b[o+27],fia_flag=field('b',b,o+28),ers_energy=field('f',b,o+37),ers_mode=b[o+41])
         d.update(ers_harvest_k=field('f',b,o+42),ers_harvest_h=field('f',b,o+46),ers_deployed=field('f',b,o+(54 if new else 50)),mguk_power=field('f',b,o+33))
         if new: d['ers_harvest_limit']=field('f',b,o+50)
     elif typ==16 and new and len(b)==269:
@@ -188,6 +188,7 @@ class Engine:
             else:
                 for key,marker in [('lap','lap_time'),('telemetry','rpm'),('car_status','fuel_laps'),('damage','wear'),('session','session_type'),('aero','regulations_2026')]:
                     if marker in d: self.fresh[key]=now
+                if 'setup' in d: self.fresh['setup']=now
             st.update(d); self.last=now
             lap=st.get('lap',0)
             if lap<=0: return
@@ -302,6 +303,25 @@ def compare(a,b):
         loss=(A[k]['lap_time']-A[j]['lap_time'])-(B[k]['lap_time']-B[j]['lap_time'])
         segments.append(dict(segment=i+1,start=i*10,end=(i+1)*10,loss=round(loss,3),speed=round(mean(x['speed'] for x in A[j:k+1])-mean(x['speed'] for x in B[j:k+1]),1),throttle=round(100*(mean(x['throttle'] for x in A[j:k+1])-mean(x['throttle'] for x in B[j:k+1])),1),brake=round(100*(mean(x['brake'] for x in A[j:k+1])-mean(x['brake'] for x in B[j:k+1])),1)))
     return dict(a=A,b=B,segments=segments,delta=a['time']-b['time'],approx=True,valid=a['valid'] and b['valid'],setup_a=a.get('setup'),setup_b=b.get('setup'),setup_changed=bool(a.get('setup_changed') or b.get('setup_changed')))
+def overlay_snapshot(status):
+    """Only display data: no console IP, local paths, raw laps or setup values."""
+    mode=status['mode']; s=status.get('state') or {}; demo=mode=='Demo'
+    fresh=status.get('fresh') or {}; connected=bool(status.get('connected'))
+    driving=connected and (demo or (fresh.get('telemetry',999)<2 and s.get('active') is not False)) and not s.get('paused')
+    group=lambda keys,ok: {key:s.get(key) if ok else None for key in keys}
+    values=group(('speed','gear','rpm','throttle','brake','tyres'),driving)
+    values.update(group(('lap','lap_time','last_lap','position','total_laps'),connected and (demo or fresh.get('lap',999)<2)))
+    values.update(group(('fuel',),connected and (demo or fresh.get('car_status',999)<2)))
+    f1=mode=='F1 25'; modern=f1 and s.get('packet_format')==2026 and s.get('regulations_2026') is True
+    if f1:
+        values.update(group(('ers_energy','ers_mode','compound','drs_allowed','brake_bias','max_rpm','fuel_laps'),connected and fresh.get('car_status',999)<2))
+        setup=s.get('setup') if connected and fresh.get('setup',999)<5 else None
+        values['diff_setting']=setup.get('on_diff') if isinstance(setup,dict) else None
+        values.update(group(('wear',),connected and fresh.get('damage',999)<2))
+        if modern:values.update(group(('active_aero','overtake_active'),connected and fresh.get('aero',999)<2))
+        else:values.update(group(('drs',),driving))
+    return dict(mode=mode,connected=connected,driving=driving,modern=modern,state=values)
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self,*args): pass
     def send(self,content,typ='application/json',code=200):
@@ -311,10 +331,15 @@ class Handler(BaseHTTPRequestHandler):
         u=urlparse(self.path); q=parse_qs(u.query)
         try:
             if u.path=='/api/status': self.send(E.status()); return
+            if u.path=='/api/overlay': self.send(overlay_snapshot(E.status())); return
             if u.path=='/api/engineer': self.send(E.engineer()); return
             if u.path=='/api/advisor':
-                st=E.status(); result=recommend(st,q.get('goal',['Race'])[0],q.get('issue',['None'])[0],q.get('track',[''])[0]); eng=E.engineer()
-                result['observed_trials']=eng.get('setup_trials',[]); result['driving_evidence']=eng.get('setup_trend')
+                st=E.status(); result=recommend(st,q.get('goal',['Race'])[0],q.get('issue',['None'])[0],q.get('track',[''])[0])
+                result['observed_trials']=[]; result['driving_evidence']=None
+                try:
+                    eng=E.engineer(); result['observed_trials']=eng.get('setup_trials',[]); result['driving_evidence']=eng.get('setup_trend')
+                except Exception:
+                    logging.exception('Adaptive setup evidence unavailable'); result['note']+=' Lap-based evidence is temporarily unavailable; baseline suggestions are still shown.'
                 if st['state'].get('session_type') in (15,16,17) and st['mode']!='Demo':
                     result['note']+=' During a race, do not treat garage-only changes as available. Review them after the session; use in-game permitted controls only.'
                 self.send(result); return
@@ -327,7 +352,7 @@ class Handler(BaseHTTPRequestHandler):
                 buf=io.StringIO(); w=csv.DictWriter(buf,fieldnames=list(r['samples'][0])); w.writeheader(); w.writerows(r['samples'])
                 body=buf.getvalue().encode(); self.send_response(200); self.send_header('Content-Type','text/csv'); self.send_header('Content-Disposition','attachment; filename="apex-lap.csv"'); self.send_header('Content-Length',str(len(body))); self.end_headers(); self.wfile.write(body); return
             if u.path=='/guide': self.send((ROOT/'START_HERE.html').read_bytes(),'text/html; charset=utf-8'); return
-            static={'/':'index.html','/index.html':'index.html','/app.js':'app.js','/style.css':'style.css','/icon.svg':'icon.svg'}
+            static={'/':'index.html','/index.html':'index.html','/app.js':'app.js','/style.css':'style.css','/icon.svg':'icon.svg','/overlay':'overlay.html','/overlay/hud':'overlay.html','/overlay/pedals':'pedals.html','/overlay.css':'overlay.css','/overlay.js':'overlay.js'}
             if u.path in static:
                 name=static[u.path]; typ={'html':'text/html; charset=utf-8','js':'application/javascript','css':'text/css','svg':'image/svg+xml'}[name.split('.')[-1]]
                 self.send((ROOT/'web'/name).read_bytes(),typ); return
@@ -359,6 +384,15 @@ if __name__=='__main__':
     E.select(*load_settings(SETTINGS))
     for fn,port in ((f1_loop,args.f1_port),(gt_loop,args.gt_port)): threading.Thread(target=fn,args=(port,),daemon=True).start()
     http=ThreadingHTTPServer(('0.0.0.0',args.port),Handler)
-    print(f'\nAPEX TELEMETRY • open on iPad: http://{ip_address()}:{args.port}\nKeep this window open. Ctrl+C to stop.\n',flush=True)
+    local_url=f'http://127.0.0.1:{http.server_port}'
+    lan_url=f'http://{ip_address()}:{http.server_port}'
+    print(
+        '\nPOLARBEAR TELEMETRY • Server running\n'
+        f'  Mac / this computer : {local_url}\n'
+        f'  iPad / LAN devices  : {lan_url}\n'
+        f'  OBS Wheel HUD       : {local_url}/overlay/hud\n'
+        f'  OBS Pedal Trace     : {local_url}/overlay/pedals\n'
+        '\nKeep this window open. Ctrl+C to stop.\n',
+        flush=True)
     try: http.serve_forever()
     except KeyboardInterrupt: pass

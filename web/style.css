@@ -55,3 +55,9 @@ body[data-game=gt] .eng-race .eng-pairs,body[data-game=demo] .eng-race .eng-pair
 .aero-strip .aero-observed{background:#2476a8}.aero-strip{margin-bottom:4px}
 #aeroMap{margin-top:14px}
 @media(max-width:660px){.live-pedals canvas{height:150px}.control-cues{gap:7px}.control-cue{padding:9px}}
+
+.setup-basics{margin:14px 0}.setup-basics>.outline{margin-top:12px}.setup-guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}.setup-guide-item{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:6px;background:#0e1a2c}.setup-guide-item>strong{font-size:13px;color:var(--fg)}.setup-guide-item>b{font-size:12px;color:#ffb075;line-height:1.45}.setup-guide-item>p{font-size:12px;color:var(--muted);line-height:1.45;margin:0;flex:1}.setup-guide-item>button{align-self:flex-start;font-size:11px}.setup-basics .hint{line-height:1.6}@media(max-width:800px){.setup-guide{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.setup-guide{grid-template-columns:1fr}}
+
+#communityBaseline{margin-bottom:12px} .community-table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;font-size:13px}
+.community-table th,.community-table td{padding:7px 9px;border-bottom:1px solid rgba(128,128,128,.18)} .community-table th{color:var(--muted);font-size:11px} .community-table td:nth-child(3){color:#56d6ad;font-weight:700}
+#communitySources{font-size:12px;margin-top:12px;color:var(--muted)} #communitySources a{color:#65c9ee;display:inline-block;padding:3px 4px}

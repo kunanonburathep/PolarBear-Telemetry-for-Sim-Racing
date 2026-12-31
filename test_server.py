@@ -41,11 +41,64 @@ class Tests(unittest.TestCase):
         self.assertTrue(any(x['name']=='Front wing' and x['target']==26 for x in result['recommendations']))
         gt=server.recommend({'mode':'GT7','connected':True,'state':{'car':123}},'Race','Wheelspin','Suzuka')
         self.assertEqual(gt['track'],'Suzuka');self.assertIsNone(gt['setup'])
+    def test_advisor_2026_and_missing_context(self):
+        status={'mode':'F1 25','connected':True,'state':{'track_id':7,'packet_format':2026,'formula':13,'setup':{'front_wing':25,'rear_wing':23,'on_diff':75}}}
+        d=server.recommend(status,'Race','Wheelspin')
+        self.assertTrue(any(r.get('key')=='on_diff' and r['target']==70 for r in d['recommendations']))
+        self.assertTrue(any(r.get('key')=='front_wing' for r in d['recommendations']))
+        status['state']['track_id']=999
+        self.assertTrue(any(r.get('key')=='on_diff' for r in server.recommend(status,'Race','Wheelspin')['recommendations']))
+        status['state']['formula']=999
+        self.assertTrue(any(r['target']=='Reduce power-side differential locking' for r in server.recommend(status,'Race','Wheelspin')['recommendations']))
+        status['connected']=False
+        d=server.recommend(status,'Race','Understeer')
+        self.assertIsNone(d['setup'])
+        self.assertTrue(any(r['target']=='Connect the game' for r in d['recommendations']))
+        self.assertTrue(any('front' in r['reason'].lower() for r in d['recommendations']))
+    def test_rb_community_baseline(self):
+        from advisor import COMMUNITY
+        self.assertEqual(len(COMMUNITY['tracks']),25)
+        for t in COMMUNITY['tracks'].values():
+            for goal in ('Race','Time Trial'):
+                sample=t[goal]
+                self.assertEqual(len(sample['sources']),sample['count'])
+                self.assertEqual(len(sample['values']),20)
+                for key,value in sample['values'].items():
+                    lo,hi=sample['ranges'][key]; self.assertTrue(lo<=value<=hi)
+        status={'mode':'F1 25','connected':True,'state':{'track_id':7,'team_id':478,'packet_format':2026,'formula':13,'weather':'Clear','setup':{'front_wing':25,'rear_wing':23}}}
+        d=server.recommend(status,'Time Trial','None')
+        self.assertTrue(d['community']['available'])
+        self.assertEqual(d['community']['values']['front_wing'],17)
+        self.assertFalse(any(r.get('key') in ('front_wing','rear_wing') for r in d['recommendations']))
+        d=server.recommend(status,'Time Trial','Understeer')
+        self.assertTrue(any(r.get('key')=='front_wing' and r['target']==26 for r in d['recommendations']))
+        self.assertTrue(server.recommend(status,'Qualifying')['community']['proxy'])
+        status['state']['track_id']=42
+        self.assertTrue(server.recommend(status,'Race')['community']['available'])
+        for key,val in [('weather','Heavy rain'),('packet_format',2025),('team_id',482),('track_id',39)]:
+            old=status['state'][key];status['state'][key]=val
+            self.assertFalse(server.recommend(status,'Race')['community']['available'])
+            status['state'][key]=old
+    def test_overlay_privacy_and_game_fields(self):
+        d=server.overlay_snapshot({'mode':'GT7','connected':True,'gt_ip':'private','ip':'private','fresh':{'telemetry':0,'lap':0,'car_status':0},'state':{'speed':230,'throttle':.8,'brake':.2,'gear':6,'active':True,'ers_energy':1000000,'fuel':12,'brake_bias':56}})
+        self.assertEqual(d['state']['speed'],230)
+        self.assertNotIn('ers_energy',d['state']);self.assertNotIn('brake_bias',d['state'])
+        self.assertNotIn('gt_ip',d)
+        self.assertNotIn('ip',d)
+        f1={'mode':'F1 25','connected':True,'fresh':{'telemetry':0,'lap':0,'car_status':0,'aero':0,'setup':0},'state':{'brake_bias':56,'max_rpm':15000,'setup':{'on_diff':75},'packet_format':2026,'regulations_2026':True,'active_aero':True,'ers_energy':2000000,'speed':223,'throttle':.9}}
+        d=server.overlay_snapshot(f1)
+        self.assertTrue(d['modern']);self.assertTrue(d['state']['active_aero']);self.assertEqual(d['state']['ers_energy'],2000000)
+        self.assertEqual(d['state']['brake_bias'],56);self.assertEqual(d['state']['diff_setting'],75)
+        f1['fresh']['setup']=6;self.assertIsNone(server.overlay_snapshot(f1)['state']['diff_setting'])
+        f1['fresh']['telemetry']=5
+        self.assertIsNone(server.overlay_snapshot(f1)['state']['throttle'])
+        f1['connected']=False
+        self.assertIsNone(server.overlay_snapshot(f1)['state']['ers_energy'])
     def test_race_packets(self):
         # Real 2025 packet layout, independent fixture offsets.
         b=bytearray(1210);o=55
-        struct.pack_into('<fff',b,o+5,18.0,100.0,9.5);b[o+22]=1;b[o+26]=17;b[o+27]=9;struct.pack_into('<f',b,o+37,2000000)
-        d=server.decode_f1(f1_packet(7,b,1))[2];self.assertEqual(d['fuel_laps'],9.5);self.assertEqual(d['ers_energy'],2000000);self.assertEqual(d['compound'],17);self.assertTrue(d['drs_allowed'])
+        b[o+3]=56;struct.pack_into('<H',b,o+17,15000);struct.pack_into('<fff',b,o+5,18.0,100.0,9.5);b[o+22]=1;b[o+26]=17;b[o+27]=9;struct.pack_into('<f',b,o+37,2000000)
+        d=server.decode_f1(f1_packet(7,b,1))[2];self.assertEqual(d['fuel_laps'],9.5);self.assertEqual(d['ers_energy'],2000000);self.assertEqual(d['compound'],17);self.assertTrue(d['drs_allowed']);self.assertEqual(d['brake_bias'],56);self.assertEqual(d['max_rpm'],15000)
         b=bytearray(1012);struct.pack_into('<4f',b,46,65,60,55,50);b[46+28]=20
         d=server.decode_f1(f1_packet(10,b,1))[2];self.assertEqual(d['wear'][0],65);self.assertEqual(d['wing_damage'][0],20)
         b=bytearray(724);b[32-29]=26;b[35-29]=15;b[153-29]=2;b[682-29]=12;b[683-29]=15;b[684-29]=7;b[155-29]=1;b[156-29:164-29]=bytes([15,5,3,30,0,22,0,70])
@@ -124,6 +177,9 @@ class Tests(unittest.TestCase):
             self.assertIn(b'MAX EDITION',urllib.request.urlopen(base+'/guide').read())
             self.assertEqual(len(get('/api/laps')),3)
             self.assertEqual(get('/api/advisor')['track'],'Silverstone (example)')
+            self.assertEqual(get('/api/overlay')['mode'],'Demo')
+            self.assertIn(b'WHEEL DASH',urllib.request.urlopen(base+'/overlay/hud').read())
+            self.assertIn(b'LAST 15S',urllib.request.urlopen(base+'/overlay/pedals').read())
             self.assertEqual(get('/api/engineer')['total'],26)
             self.assertEqual(len(get('/api/engineer')['energy']['segments']),20)
             req=urllib.request.Request(base+'/api/mode',data=b'{"mode":"F1 25"}',headers={'Content-Type':'application/json'})

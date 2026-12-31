@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PolarBear Pedal Trace</title><link rel="stylesheet" href="/overlay.css"></head>
+<body data-overlay="pedals"><main class="pedal-hud">
+<header><span class="brand">PEDALS <span>LAST 15S</span></span><span id="source" class="status">WAITING</span></header>
+<div class="pedals"><div><span>THROTTLE <b id="throttle">—</b></span><div class="bar"><i id="throttleBar"></i></div></div><div><span>BRAKE <b id="brake">—</b></span><div class="bar brake"><i id="brakeBar"></i></div></div></div>
+<canvas id="chart" role="img" aria-label="Rolling 15-second throttle and brake history"></canvas>
+<div class="graph-footer"><span>−15 SEC</span><span id="notice">Waiting for telemetry</span><span>NOW</span></div>
+</main><script src="/overlay.js"></script></body></html>

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PolarBear Wheel HUD</title><link rel="stylesheet" href="/overlay.css"></head>
+<body data-overlay="wheel"><main class="wheel-hud">
+<header><span class="brand">POLARBEAR <span>WHEEL DASH</span></span><span id="source" class="status">WAITING</span></header>
+<div class="rev" id="rev" aria-label="Engine RPM progression"></div>
+<div class="wheel-main">
+<div class="tyre-column"><div class="tyre"><span>FL</span><b id="fl">—</b><small id="wearFl">—</small></div><div class="tyre"><span>RL</span><b id="rl">—</b><small id="wearRl">—</small></div></div>
+<div class="wheel-center"><div><span>KM/H</span><strong id="speed">—</strong></div><div class="gear"><span>GEAR</span><strong id="gear">—</strong></div><div><span>RPM</span><strong id="rpm">—</strong><small id="position">P —</small></div></div>
+<div class="tyre-column"><div class="tyre"><span>FR</span><b id="fr">—</b><small id="wearFr">—</small></div><div class="tyre"><span>RR</span><b id="rr">—</b><small id="wearRr">—</small></div></div>
+</div>
+<div class="wheel-metrics"><div class="f1 hidden"><span>BB</span><b id="bb">—</b></div><div class="f1 hidden"><span>DIFF SET</span><b id="diff">—</b></div><div class="f1 hidden"><span>ERS</span><b id="ers">—</b></div><div class="f1 hidden"><span id="aeroLabel">DRS</span><b id="aero">—</b></div><div><span>FUEL</span><b id="fuel">—</b></div><div><span>LAP</span><b id="lap">—</b></div></div>
+</main><script src="/overlay.js"></script></body></html>

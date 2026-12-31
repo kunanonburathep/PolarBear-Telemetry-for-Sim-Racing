@@ -82,3 +82,9 @@ Drive three complete laps first. Then open **Analysis** to compare the selected 
 Stop the running server before updating. Back up `sessions/` (lap recordings) and `settings.local.json` (private connection settings), then preserve these files in the new installation. Run Start.command again. These files are ignored by Git.
 
 Use only your trusted local network. The dashboard has no authentication; do not expose or port-forward it to the Internet. This is experimental simulator telemetry software, not a guaranteed optimal race engineer.
+
+## OBS racing HUD
+
+On the same Mac, add two OBS **Browser Sources** at 30 FPS: wheel dash `http://127.0.0.1:8765/overlay/hud` (600 × 220) and pedals `http://127.0.0.1:8765/overlay/pedals` (480 × 170). Position independently above the capture-card source. Keep the server running, no custom CSS needed. Play via HDMI passthrough, not OBS preview, for lower display latency.
+
+For dry 2026 Red Bull Racing sessions, Car Setup includes community reference values for all 24 calendar circuits plus Imola. Select Race or Time Trial (Qualifying uses Time Trial as a proxy), compare values, set them manually, and select handling feedback only after driving. Source links and sample counts appear in the table; this is a sampled starting point, not a validated fastest setup.
